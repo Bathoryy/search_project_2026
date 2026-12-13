@@ -7,8 +7,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from src.data import read_jsonl
-from src.download import sha256
+from src.data import read_jsonl, sha256
 
 
 class ReproduceTest(unittest.TestCase):

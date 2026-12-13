@@ -6,7 +6,7 @@ from pathlib import Path
 from shutil import copyfileobj
 from urllib.parse import parse_qs, urlsplit
 
-from src.bm25 import BM25
+from src.pipeline import DEFAULT_CONFIG, build_retriever, load_config
 from src.data import load_corpus, load_queries, read_jsonl
 from src.inverted_index import tokenize
 
@@ -38,7 +38,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url = urlsplit(self.path)
         if url.path == "/":
-            return self.serve_file(Path("web/index.html"), "text/html; charset=utf-8")
+            return self.serve_file(Path("src/index.html"), "text/html; charset=utf-8")
         if url.path == "/eda.png":
             return self.serve_file(Path("results/eda.png"), "image/png")
         if url.path == "/eda.ipynb":
@@ -47,7 +47,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.serve_file(bundle, "application/zip", True)
         if url.path == "/api/state":
             return self.send_data({"queries": queries, "bundle": bool(bundle),
-                                   "docs": model.index.n, "terms": len(model.index.postings)})
+                                   "docs": model.index.n, "terms": len(model.index.postings),
+                                   "k1": model.k1, "b": model.b})
         if url.path == "/api/pool":
             return self.send_data(judging)
         if url.path == "/api/search":
@@ -69,14 +70,16 @@ if __name__ == "__main__":
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=3000)
     parser.add_argument("--bundle", type=Path, help="Optional downloadable project archive")
+    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     args = parser.parse_args()
+    config = load_config(args.config)
     bundle = args.bundle
     if bundle and not bundle.is_file():
         parser.error("Archive not found")
     queries = load_queries()
     judging = read_jsonl("results/pool.jsonl")
     docs = {d["doc_id"]: d for d in load_corpus()}
-    model = BM25().fit(docs.values())
+    model = build_retriever(docs.values(), config)
     server = ThreadingHTTPServer((args.host, args.port), Handler)
     print(f"http://{args.host}:{args.port}/", flush=True)
     server.serve_forever()

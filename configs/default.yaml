@@ -1,0 +1,7 @@
+# Settings shared by the CLI and the BM25 demo.
+seed: 20260605
+bm25:
+  k1: 1.5
+  b: 0.75
+retrieval_depth: 100
+pool_depth: 10

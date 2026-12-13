@@ -1,12 +1,22 @@
-"""Known-item check: can a title retrieve its own abstract? No human qrels."""
+"""Save first-stage rankings and run a title-to-abstract diagnostic."""
 import csv
 from pathlib import Path
 from statistics import mean
 
-from prepare_data import sample_key
+from scripts.prepare_data import sample_key
 from src.bm25 import BM25
 from src.data import load_corpus
 from src.metrics import reciprocal_rank
+
+
+def rank(model, queries, name, depth, out_dir):
+    runs = {q["query_id"]: model.search(q["query"], k=depth) for q in queries}
+    with (out_dir / f"{name}.tsv").open("w", encoding="utf-8", newline="\n") as f:
+        f.write("query_id\tdoc_id\trank\tscore\n")
+        for qid, hits in runs.items():
+            for i, (doc, score) in enumerate(hits, 1):
+                f.write(f"{qid}\t{doc}\t{i}\t{score:.10f}\n")
+    return runs
 
 
 def check(documents, n=200):

@@ -5,8 +5,10 @@ from tempfile import TemporaryDirectory
 
 from src.bm25 import BM25
 from src.inverted_index import InvertedIndex, tokenize
-from src.metrics import average_precision, evaluate, ndcg_at_k, reciprocal_rank
-from src.pooling import load_qrels, pool
+from src.evaluation import evaluate
+from src.metrics import average_precision, ndcg_at_k, reciprocal_rank
+from scripts.annotation import load_qrels
+from scripts.pooling import pool
 
 
 def doc(did, abstract, title=""):

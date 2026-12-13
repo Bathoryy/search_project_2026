@@ -84,7 +84,7 @@ code{font-size:14px;overflow-wrap:anywhere}
 <p class="measure">Введите запрос на английском. BM25 ищет совпадения в заголовках и аннотациях.</p>
 <form id="searchform"><input type="search" id="term" placeholder="Например, graph neural networks" maxlength="400" required aria-label="Поисковый запрос" value="graph neural networks for molecular property prediction"><button class="primary">Найти</button></form>
 <div class="row"><label for="examples" class="small">Попробовать другой запрос</label><select id="examples" aria-label="Примеры запросов"></select></div>
-<div class="line"><strong id="summary" aria-live="polite"></strong><small>k₁ = 1,5 &nbsp; · &nbsp; b = 0,75 &nbsp; · &nbsp; по убыванию балла</small></div>
+<div class="line"><strong id="summary" aria-live="polite"></strong><small id="params"></small></div>
 <div id="hits"></div>
 </section>
 <section id="eda" hidden>
@@ -242,6 +242,7 @@ async function route(){
 }
 (async()=>{
   const state=await request('/api/state');queries=state.queries;
+  $('params').textContent='k₁ = '+state.k1.toLocaleString('ru-RU')+' · b = '+state.b.toLocaleString('ru-RU')+' · по убыванию балла';
   $('bundle').hidden=!state.bundle;
   $('examples').add(new Option('Выбрать из '+queries.length+' примеров',''));
   for(const q of queries)for(const id of ['examples','which'])$(id).add(new Option(q.query_id+' · '+q.query,q.query_id));

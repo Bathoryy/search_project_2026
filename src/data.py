@@ -1,10 +1,14 @@
 import json
+from hashlib import file_digest
 from pathlib import Path
-
-from .download import sha256
 
 CORPUS = Path("data/corpus.jsonl")
 QUERIES = Path("data/queries.jsonl")
+
+
+def sha256(path):
+    with open(path, "rb") as f:
+        return file_digest(f, "sha256").hexdigest()
 
 
 def read_jsonl(path):
