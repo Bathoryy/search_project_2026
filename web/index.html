@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResearchSearch · поиск по arXiv</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152e43;--muted:#526678;--edge:#d7e1e4;--green:#00695b;--sage:#e5f4ed;--bg:#f4f7f6}
+body{margin:0;font:16px/1.53 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+main,header>div{max-width:1080px;padding:0 28px;margin:auto}
+header{background:white;border-bottom:1px solid var(--edge)}
+header>div,nav,.row,form,.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header>div{min-height:80px;justify-content:space-between}
+.brand{font-size:21px;font-weight:750;display:flex;align-items:center;gap:10px;letter-spacing:-.7px;color:var(--ink)}
+nav a{font-size:15px;display:inline-block;padding:8px 11px;color:var(--muted);font-weight:550}
+nav a.active{background:var(--sage);border-radius:8px;color:var(--green)}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+main{padding-top:48px;padding-bottom:72px}
+h1,h2,h3,p{margin:0;overflow-wrap:anywhere}
+h1{font-size:clamp(29px,4.2vw,45px);letter-spacing:-1.6px;line-height:1.13;margin:10px 0 15px}
+h2{font-size:23px;line-height:1.3;letter-spacing:-.45px;margin-bottom:12px}
+h3{font-size:19px;line-height:1.35;letter-spacing:-.15px;margin-bottom:8px}
+.small,small,.fine{color:var(--muted);font-size:14px}
+.eyebrow,.score,.rank{color:var(--green);font:600 13px/1.45 ui-monospace,monospace;letter-spacing:.03em}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em}
+[hidden]{display:none!important}
+button,.button,input,select{font:inherit;border:1px solid #c5d3d9;border-radius:9px;color:var(--ink);background:white;min-height:44px;padding:9px 16px}
+button,.button{cursor:pointer;font-size:15px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:hover,.button:hover{border-color:var(--green);color:var(--green);text-decoration:none}
+.primary,.primary:hover{color:white;background:var(--green);border-color:var(--green)}
+.primary:hover{background:#005146}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #4bb3a6;outline-offset:3px}
+form{margin:25px 0 14px;gap:10px}
+input{flex:1;min-width:0;height:56px;padding:12px 18px;font-size:17px}
+form button{height:56px;padding:10px 27px;font-size:16px}
+select{max-width:100%;text-overflow:ellipsis;font-size:14px}
+#examples{color:var(--green);background:transparent;border:0;padding:0 4px;min-height:30px;max-width:min(100%,510px);cursor:pointer}
+.line{border-top:1px solid var(--edge);margin-top:30px;padding:20px 0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+article,.panel{background:white;border:1px solid var(--edge);border-radius:14px;padding:24px;margin-bottom:14px}
+article>div{min-width:0}article{display:flex;align-items:flex-start;gap:19px}
+article h3 a{color:var(--ink)}
+.rank{font-size:17px;line-height:1.6}
+article p{font-size:15px;color:#425568;line-height:1.6}
+.meta{margin:0 0 10px;display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.author{font-size:14px;color:var(--muted);margin-bottom:7px}
+.clip{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.link{border:0;min-height:0;background:transparent;color:var(--green);padding:0;font-size:14px;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.grid b{display:block;font-size:30px;color:var(--green);letter-spacing:-1px}
+.chart{width:100%;display:block}
+.panel p+p{margin-top:14px}
+.measure{max-width:79ch;color:#375268}
+.actions{margin:20px 0;gap:10px}
+.actions button{flex:1}
+progress{width:100%;accent-color:var(--green);height:10px;margin-bottom:22px}
+#intent{margin:4px 0 20px}
+#abstract{font-size:16px;line-height:1.66;margin-top:13px}
+#paper{margin-top:8px}
+#state{min-height:18px;color:var(--green)}
+#warning{color:#8e332c}
+#judging .panel{padding:26px}
+.selected{border-color:var(--green);background:var(--sage);color:var(--green)}
+#foot{margin-top:38px;border-top:1px solid var(--edge);padding-top:21px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#query{font-size:20px;letter-spacing:-.4px}
+code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:770px){main,header>div{padding-left:17px;padding-right:17px}header>div{padding-block:14px;gap:12px}nav{width:100%;order:3;gap:6px;justify-content:space-between}nav a{padding:7px 10px}main{padding-top:28px}.grid{grid-template-columns:1fr;gap:8px}.grid .panel{margin:0;padding:14px}.grid b{display:inline;margin-right:10px;font-size:22px}.grid+.panel{margin-top:12px}.panel,article,#judging .panel{padding:16px}article{gap:10px}.actions{gap:7px}.actions button{padding:9px 7px;font-size:14px}.brand{font-size:18px}.brand svg{width:27px}#bundle{font-size:13px;padding:7px 9px;min-height:38px}form button{padding:10px 16px}form input{font-size:16px;padding:10px}.row{gap:10px}.meta{gap:8px}.line{margin-top:17px}.rank{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div>
+<a class="brand" href="#search"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#00695b" stroke-width="2.6" stroke-linecap="round"><path d="M3 5h16M3 12h8M3 19h6M3 26h8"/><circle cx="20" cy="18" r="7"/><path d="m25 23 5 6"/></svg>ResearchSearch</a>
+<nav><a href="#search">Поиск</a><a href="#eda">Анализ данных</a><a href="#label">Разметка</a></nav>
+<a hidden class="button primary" id="bundle" href="/research-search.zip" download><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M8 1v9m-4-4 4 4 4-4M2 11v3h12v-3"/></svg> Скачать проект</a>
+</div></header>
+<main>
+<p id="warning" role="alert"></p>
+<section id="search" hidden>
+<div class="eyebrow">arXiv &nbsp; / &nbsp; 2020–2025 &nbsp; / &nbsp; BM25</div>
+<h1>Поиск по 50 000 статьям</h1>
+<p class="measure">Введите запрос на английском. BM25 ищет совпадения в заголовках и аннотациях.</p>
+<form id="searchform"><input type="search" id="term" placeholder="Например, graph neural networks" maxlength="400" required aria-label="Поисковый запрос" value="graph neural networks for molecular property prediction"><button class="primary">Найти</button></form>
+<div class="row"><label for="examples" class="small">Попробовать другой запрос</label><select id="examples" aria-label="Примеры запросов"></select></div>
+<div class="line"><strong id="summary" aria-live="polite"></strong><small>k₁ = 1,5 &nbsp; · &nbsp; b = 0,75 &nbsp; · &nbsp; по убыванию балла</small></div>
+<div id="hits"></div>
+</section>
+<section id="eda" hidden>
+<div class="eyebrow">Анализ корпуса &nbsp; / &nbsp; EDA</div>
+<h1>Что попало в индекс</h1>
+<p class="measure">Из 1 282 658 записей arXiv по шести тематическим меткам отобрали 411 365. Удалили 31 точный дубль по заголовку и аннотации. Из оставшихся взяли 50 000 статей с фиксированным seed 20260605.</p>
+<div class="grid">
+<div class="panel"><b>90 304</b>разных токена</div>
+<div class="panel"><b>194</b>токена в медианном тексте</div>
+<div class="panel"><b>68,6%</b>статей с несколькими метками</div></div>
+<div class="panel"><a href="/eda.png" target="_blank" rel="noopener"><img class="chart" src="/eda.png" alt="Распределения по годам, категориям, длине статей и документной частоте терминов"></a></div>
+<div class="panel">
+<h2>Как это влияет на поиск</h2>
+<p>У 58,1% терминов всего один документ. Редкие слова получают высокий вес. В запросе <em>find pictures that match a sentence</em> одно слово <em>pictures</em> дало 11,10 из 16,28 балла первой статье. В ней из картинок генерируют музыку, хотя пользователь ищет картинки по тексту.</p>
+<p>Для проверки индекса мы взяли 200 заголовков как запросы и искали только по аннотациям. Своя статья оказалась первой в 167 случаях и в десятке в 186. Для оценки качества на обычных запросах нужна <a href="#label">разметка</a>.</p>
+</div>
+<div class="row"><a class="button primary" href="/eda.ipynb" download>Ноутбук EDA</a><a href="/eda.png" class="button" download>Графики PNG</a><a href="https://huggingface.co/datasets/open-index/open-arxiv/tree/2c4a95d5fbe68ec3b156674a412dbfcccb59abe9" target="_blank" rel="noopener">Источник данных</a></div>
+</section>
+<section id="label" hidden>
+<div class="eyebrow">Разметка релевантности &nbsp; / &nbsp; 0–2</div>
+<h1>Насколько полезна статья?</h1>
+<p class="measure">Оценивайте по заголовку и аннотации. Для оценки 2 должны выполняться все ключевые условия. Связанная работа, которая решает часть задачи, получает 1. Одного совпадения слов недостаточно.</p>
+<div class="line"><strong id="count"></strong><select id="which" aria-label="Выбрать запрос"></select></div>
+<progress id="progress" value="0" max="1"></progress>
+<div class="eyebrow" id="qid"></div>
+<h2 id="query"></h2>
+<p class="measure" id="intent"></p>
+<div class="panel" id="judging">
+<h3 id="paper"></h3>
+<a id="arxiv" target="_blank" rel="noopener" class="fine"></a>
+<p id="abstract"></p>
+<div class="actions">
+<button data-grade="0">0 · Не подходит</button><button data-grade="1">1 · Частично</button><button data-grade="2">2 · Прямой ответ</button>
+</div>
+<div class="row"><button id="prev">← Назад</button><button id="next">Дальше →</button><button id="unrated">К пропущенной</button><span class="fine" id="current"></span></div>
+</div>
+<p class="small" id="state" role="status"></p>
+<div class="actions"><a href="#" class="primary button" id="save" download="qrels.tsv">Скачать оценки TSV</a><button type="button" style="flex:none" id="load">Загрузить оценки</button><input id="importfile" type="file" accept=".tsv" hidden></div>
+<p class="small">Оценки хранятся в этом браузере. Скачивайте TSV для резервной копии и объединения оценок команды. После разметки всех пар положите файл в <code>data/qrels.tsv</code> и выполните <code>python reproduce.py</code>.</p>
+</section>
+<div id="foot" class="small"><span>ResearchSearch &nbsp; / &nbsp; Python · BM25</span><a href="https://levshaazz.github.io/deep-learning-for-search-summer-2026/en/assignments/project-search/" target="_blank" rel="noopener">Задание курса</a></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function el(tag,txt='',cls=''){let e=document.createElement(tag);e.className=cls;e.textContent=txt;return e}
+async function request(path){
+  const res=await fetch(path);
+  if(!res.ok)throw Error(res.status===400?(await res.json()).error:'Не удалось получить данные. Обновите страницу.');
+  return await res.json();
+}
+function warn(e){$('warning').textContent=e.message}
+let pool=[], pos=0, seq=0, loaded=false, queries=[], grades={};
+const key='researchsearch-judgments-v1';
+try{grades=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+function persist(){
+  try{localStorage.setItem(key,JSON.stringify(grades))}
+  catch{$('warning').textContent='Локальное сохранение отключено. Скачайте TSV перед закрытием страницы.'}
+}
+async function search(){
+  const q=$('term').value.trim(), ticket=++seq;
+  $('warning').textContent=''; $('summary').textContent='Поиск…';$('hits').replaceChildren();
+  $('examples').value=queries.find(x=>x.query===q)?.query_id||'';
+  try{
+    const hits=await request('/api/search?q='+encodeURIComponent(q));
+    if(ticket!==seq)return;
+    $('summary').textContent=hits.length?'Первые результаты · '+hits.length:'Совпадений нет. Попробуйте другие слова.';
+    hits.forEach((d,i)=>{
+      const item=el('article'), body=el('div'), title=el('h3'), link=el('a',d.title+'');
+      link.href=d.url;link.target='_blank';link.rel='noopener';title.append(link);
+      const meta=el('div','','meta');
+      meta.append(el('span','BM25 '+d.score.toFixed(3),'score'),el('span',d.doc_id),el('span',d.categories.join(' · ')));
+      const abstract=el('p',d.abstract,'clip'), expand=el('button','Показать полностью','link');
+      expand.onclick=()=>{expand.textContent=abstract.classList.toggle('clip')?'Показать полностью':'Свернуть'};
+      const authors=d.authors.slice(0,4).join(', ')+(d.authors.length>4?' и др.':'');
+      body.append(meta,title,el('div',authors,'author'),abstract,expand);
+      item.append(el('span',String(i+1).padStart(2,'0'),'rank'),body);$('hits').append(item)
+    });
+  }catch(e){if(ticket===seq){$('summary').textContent='';warn(e)}}
+}
+$('searchform').onsubmit=e=>{e.preventDefault();search()};
+$('examples').onchange=()=>{
+ const q=queries.find(x=>x.query_id===$('examples').value); if(q){$('term').value=q.query;search()}
+};
+function missing(r){return grades[r.signature]===undefined}
+function show(){
+  const r=pool[pos], n=pool.filter(x=>!missing(x)).length;
+  $('which').value=r.query_id;$('count').textContent='Оценено '+n+' из '+pool.length;
+  $('progress').max=pool.length;$('progress').value=n;
+  $('qid').textContent=r.query_id+' · '+r.kind;$('query').textContent=r.query;
+  $('intent').textContent=r.intent;$('paper').textContent=r.title;
+  $('arxiv').href=r.url;$('arxiv').textContent='arXiv '+r.doc_id+'';$('abstract').textContent=r.abstract;
+  $('prev').disabled=pos===0;$('next').disabled=pos===pool.length-1;$('unrated').disabled=n===pool.length;
+  $('current').textContent='Пара '+(pos+1)+' · '+(missing(r)?'нет оценки':'оценка '+grades[r.signature]);
+  for(const btn of document.querySelectorAll('[data-grade]')){
+    const yes=grades[r.signature]===Number(btn.dataset.grade);
+    btn.classList.toggle('selected',yes);btn.setAttribute('aria-pressed',String(yes));
+  }
+  $('state').textContent=n===pool.length?'Готово. Скачайте файл qrels.tsv для расчёта метрик.':'Клавиши 0, 1, 2 ставят оценку и открывают следующую пару.';
+}
+function nextMissing(){
+  let idx=pool.findIndex((r,i)=>i>pos&&missing(r));
+  if(idx<0)idx=pool.findIndex(missing);
+  if(idx!==-1)pos=idx;
+}
+function move(){show();$('qid').scrollIntoView({block:'start'})}
+function grade(n){
+  grades[pool[pos].signature]=n;persist();nextMissing();move()
+}
+for(const btn of document.querySelectorAll('[data-grade]'))btn.onclick=()=>grade(Number(btn.dataset.grade));
+$('which').onchange=()=>{
+  const selected=r=>r.query_id===$('which').value;
+  pos=pool.findIndex(r=>selected(r)&&missing(r)); if(pos<0)pos=pool.findIndex(selected);show()
+};
+$('prev').onclick=()=>{pos--;move()};$('next').onclick=()=>{pos++;move()};
+$('unrated').onclick=()=>{nextMissing();move()};
+document.addEventListener('keydown',e=>{
+  if(!$('label').hidden && pool.length && !e.repeat && !e.altKey && !e.ctrlKey && !e.metaKey &&
+      !['SELECT','INPUT'].includes(e.target.tagName) && /^[012]$/.test(e.key)){e.preventDefault();grade(Number(e.key))}
+});
+const heading='query_id\tdoc_id\trelevance\tsignature';
+$('save').onclick=e=>{
+  const rows=pool.filter(r=>!missing(r)).map(r=>[r.query_id,r.doc_id,grades[r.signature],r.signature].join('\t'));
+  const url=URL.createObjectURL(new Blob([[heading,...rows].join('\n')+'\n'],{type:'text/tab-separated-values'}));
+  e.currentTarget.href=url;setTimeout(()=>URL.revokeObjectURL(url),2000)
+};
+$('load').onclick=()=>$('importfile').click();
+$('importfile').onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    let lines=(await file.text()).trim().split(/\r?\n/);
+    if(lines.shift()!==heading||!lines.length)throw Error('Нужен непустой TSV из этой формы.');
+    const merged={...grades};
+    for(const line of lines){
+      const [qid,did,g,sig]=line.split('\t');
+      if(!pool.some(r=>r.query_id===qid&&r.doc_id===did&&r.signature===sig)||!/^[012]$/.test(g))
+        throw Error('Несовместимая строка '+qid+' / '+did+'. Изменений нет.');
+      if(merged[sig]!==undefined&&merged[sig]!==Number(g))
+        throw Error('Разные оценки '+qid+' / '+did+'. Согласуйте оценку перед импортом. Изменений нет.');
+      merged[sig]=Number(g)
+    }
+    grades=merged;persist();pos=-1;nextMissing();pos=Math.max(0,pos);show();$('state').textContent='Загружено строк: '+lines.length
+  }catch(e){$('state').textContent=e.message}
+  $('importfile').value=''
+};
+async function route(){
+ const page=['#label','#eda'].includes(location.hash)?location.hash:'#search';
+ for(const s of document.querySelectorAll('section'))s.hidden='#'+s.id!==page;
+ for(const link of document.querySelectorAll('nav a'))link.classList.toggle('active',link.hash===page);
+ $('warning').textContent='';
+ if(page==='#search'&&!loaded){loaded=true;await search()}
+ if(page==='#label'&&!pool.length){
+   pool=await request('/api/pool');pos=Math.max(0,pool.findIndex(missing));show()
+ }
+ window.scrollTo(0,0)
+}
+(async()=>{
+  const state=await request('/api/state');queries=state.queries;
+  $('bundle').hidden=!state.bundle;
+  $('examples').add(new Option('Выбрать из '+queries.length+' примеров',''));
+  for(const q of queries)for(const id of ['examples','which'])$(id).add(new Option(q.query_id+' · '+q.query,q.query_id));
+  window.onhashchange=()=>route().catch(warn);await route()
+})().catch(warn);
+</script>
+</body></html>

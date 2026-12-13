@@ -1,0 +1,30 @@
+{"query_id":"q01","kind":"exact","query":"decoupled knowledge distillation","intent":"Раздельная дистилляция целевого класса и остальных классов."}
+{"query_id":"q02","kind":"exact","query":"late interaction neural retrieval ColBERT","intent":"Поиск текстов через позднее взаимодействие токенов, как в ColBERT."}
+{"query_id":"q03","kind":"exact","query":"low rank adaptation of large language models","intent":"Дообучение LLM с помощью низкоранговых адаптеров."}
+{"query_id":"q04","kind":"exact","query":"graph neural networks for molecular property prediction","intent":"Предсказание свойств молекул по графу с помощью GNN."}
+{"query_id":"q05","kind":"exact","query":"denoising diffusion probabilistic models for image generation","intent":"Генерация изображений моделями диффузии с удалением шума."}
+{"query_id":"q06","kind":"semantic","query":"training small models using predictions of larger models","intent":"Меньшая модель учится у большей по предсказаниям учителя."}
+{"query_id":"q07","kind":"semantic","query":"how can a model learn new tasks without forgetting earlier ones","intent":"Методы сохранения навыков при последовательном обучении."}
+{"query_id":"q08","kind":"semantic","query":"find pictures that match a sentence","intent":"Извлечение изображений из коллекции по текстовому описанию, без генерации."}
+{"query_id":"q09","kind":"semantic","query":"how to tell when a chatbot makes up facts","intent":"Обнаружение выдуманных фактов в ответах генеративных моделей."}
+{"query_id":"q10","kind":"semantic","query":"teach a robot by showing it what a human does","intent":"Обучение робота по демонстрациям действий человека."}
+{"query_id":"q11","kind":"comparative","query":"comparing sparse and dense retrieval methods","intent":"Прямое эмпирическое сравнение лексического и плотного поиска информации."}
+{"query_id":"q12","kind":"comparative","query":"vision transformers versus convolutional networks for image classification","intent":"Сравнение ViT и CNN именно в классификации изображений."}
+{"query_id":"q13","kind":"comparative","query":"fine tuning versus in context learning for text classification","intent":"Сопоставление дообучения и обучения в контексте на классификации текстов."}
+{"query_id":"q14","kind":"comparative","query":"diffusion models versus GANs for image synthesis","intent":"Прямое сравнение диффузии и GAN для синтеза изображений."}
+{"query_id":"q15","kind":"comparative","query":"comparison of Adam and SGD generalization","intent":"Сравнение обобщающей способности моделей после обучения Adam и SGD."}
+{"query_id":"q16","kind":"problem","query":"how to improve robustness to noisy labels","intent":"Методы обучения с ошибочными метками классов."}
+{"query_id":"q17","kind":"problem","query":"detecting distribution shifts in deployed machine learning models","intent":"Обнаружение изменения распределения данных при эксплуатации модели."}
+{"query_id":"q18","kind":"problem","query":"reduce hallucinations in retrieval augmented generation","intent":"Снижение фактических ошибок именно в системах RAG."}
+{"query_id":"q19","kind":"problem","query":"speed up autoregressive language model inference","intent":"Снижение задержки генерации текста авторегрессионной моделью."}
+{"query_id":"q20","kind":"problem","query":"how to handle class imbalance in classification","intent":"Методы борьбы с дисбалансом классов в классификации."}
+{"query_id":"q21","kind":"constraints","query":"efficient image classification on low memory mobile devices","intent":"Мобильная классификация изображений с ограниченным объёмом памяти."}
+{"query_id":"q22","kind":"constraints","query":"privacy preserving federated learning with non IID data","intent":"Федеративное обучение одновременно с защитой приватности и неоднородными данными."}
+{"query_id":"q23","kind":"constraints","query":"few shot medical image segmentation with limited annotations","intent":"Сегментация медицинских снимков по малому числу размеченных примеров."}
+{"query_id":"q24","kind":"constraints","query":"real time object detection for autonomous driving at night","intent":"Детекция объектов на дороге ночью в реальном времени."}
+{"query_id":"q25","kind":"constraints","query":"unsupervised domain adaptation for low resource machine translation","intent":"Перенос машинного перевода в новый домен без разметки при дефиците данных."}
+{"query_id":"q26","kind":"broad","query":"evaluation of retrieval augmented generation","intent":"Метрики, наборы данных и протоколы оценки RAG."}
+{"query_id":"q27","kind":"broad","query":"explainable artificial intelligence in healthcare","intent":"Интерпретируемые решения ИИ в медицине."}
+{"query_id":"q28","kind":"broad","query":"self supervised learning for speech recognition","intent":"Самообучение на аудио для распознавания речи."}
+{"query_id":"q29","kind":"broad","query":"fairness in recommender systems","intent":"Справедливость рекомендаций для пользователей или поставщиков."}
+{"query_id":"q30","kind":"broad","query":"uncertainty quantification in deep learning","intent":"Методы количественной оценки неопределённости нейросетей."}

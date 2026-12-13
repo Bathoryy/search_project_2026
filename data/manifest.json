@@ -1,0 +1,27 @@
+{
+  "source": "https://huggingface.co/datasets/open-index/open-arxiv",
+  "revision": "2c4a95d5fbe68ec3b156674a412dbfcccb59abe9",
+  "seed": 20260605,
+  "any_category": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CV",
+    "cs.IR",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "months": [
+    "2020-01",
+    "2025-12"
+  ],
+  "counts": {
+    "raw": 1282658,
+    "out_of_topic": 871293,
+    "missing_required": 0,
+    "duplicate_id": 0,
+    "duplicate_text": 31,
+    "eligible": 411334
+  },
+  "sample": 50000,
+  "sha256": "664f43af861424f22dfd534fe5564f351bbcd530d26c3ca6e6c2fa122a9bf3b6"
+}

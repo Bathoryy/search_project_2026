@@ -1,0 +1,26 @@
+import json
+from pathlib import Path
+
+from .download import sha256
+
+CORPUS = Path("data/corpus.jsonl")
+QUERIES = Path("data/queries.jsonl")
+
+
+def read_jsonl(path):
+    with open(path, encoding="utf-8") as file:
+        return [json.loads(line) for line in file if line.strip()]
+
+
+def load_corpus():
+    manifest = json.loads(Path("data/manifest.json").read_text())
+    if sha256(CORPUS) != manifest["sha256"]:
+        raise ValueError("Содержимое corpus.jsonl отличается от manifest.json")
+    return read_jsonl(CORPUS)
+
+
+def load_queries():
+    queries = read_jsonl(QUERIES)
+    if not queries or len({q["query_id"] for q in queries}) != len(queries):
+        raise ValueError("Нужны запросы с уникальными query_id")
+    return queries

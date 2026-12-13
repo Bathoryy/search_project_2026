@@ -1,0 +1,5 @@
+# Optional for online ingestion and for running the EDA notebook on Python 3.12
+pyarrow==20.0.0
+numpy==2.3.5
+matplotlib==3.10.8
+ipykernel==6.29.5
