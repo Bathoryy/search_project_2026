@@ -1,0 +1,6 @@
+-r requirements-audit.txt
+scikit-learn>=1.5,<2
+sentence-transformers>=3.4,<6
+transformers>=4.48.3,<5
+torch>=2.6,<3
+PyYAML>=6,<7

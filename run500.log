@@ -1,0 +1,520 @@
+Preparing corpus and queries
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797207417.796989     173 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files:  25%|██▌       | 1/4 [01:01<03:03, 61.30s/it]
+Fetching 4 files: 100%|██████████| 4/4 [01:01<00:00, 15.33s/it]
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:07<00:21,  7.06s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:20<00:21, 10.61s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:36<00:13, 13.28s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:51<00:00, 14.04s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:51<00:00, 12.95s/it]
+Judged 4/1500 new pairs
+Judged 44/1500 new pairs
+Judged 84/1500 new pairs
+Judged 124/1500 new pairs
+Judged 164/1500 new pairs
+Judged 204/1500 new pairs
+Judged 244/1500 new pairs
+Judged 284/1500 new pairs
+Judged 324/1500 new pairs
+Judged 364/1500 new pairs
+Judged 404/1500 new pairs
+Judged 444/1500 new pairs
+Judged 484/1500 new pairs
+Judged 524/1500 new pairs
+Judged 564/1500 new pairs
+Judged 604/1500 new pairs
+Judged 644/1500 new pairs
+Judged 684/1500 new pairs
+Judged 724/1500 new pairs
+Judged 764/1500 new pairs
+Judged 804/1500 new pairs
+Judged 844/1500 new pairs
+Judged 884/1500 new pairs
+Judged 924/1500 new pairs
+Judged 964/1500 new pairs
+Judged 1004/1500 new pairs
+Judged 1044/1500 new pairs
+Judged 1084/1500 new pairs
+Judged 1124/1500 new pairs
+Judged 1164/1500 new pairs
+Judged 1204/1500 new pairs
+Judged 1244/1500 new pairs
+Judged 1284/1500 new pairs
+Judged 1324/1500 new pairs
+Judged 1364/1500 new pairs
+Judged 1404/1500 new pairs
+Judged 1444/1500 new pairs
+Judged 1484/1500 new pairs
+CP2 saved; building neural indexes
+Encoded 2048/500000
+Encoded 12288/500000
+Encoded 22528/500000
+Encoded 32768/500000
+Encoded 43008/500000
+Encoded 53248/500000
+Encoded 63488/500000
+Encoded 73728/500000
+Encoded 83968/500000
+Encoded 94208/500000
+Encoded 104448/500000
+Encoded 114688/500000
+Encoded 124928/500000
+Encoded 135168/500000
+Encoded 145408/500000
+Encoded 155648/500000
+Encoded 165888/500000
+Encoded 176128/500000
+Encoded 186368/500000
+Encoded 196608/500000
+Encoded 206848/500000
+Encoded 217088/500000
+Encoded 227328/500000
+Encoded 237568/500000
+Encoded 247808/500000
+Encoded 258048/500000
+Encoded 268288/500000
+Encoded 278528/500000
+Encoded 288768/500000
+Encoded 299008/500000
+Encoded 309248/500000
+Encoded 319488/500000
+Encoded 329728/500000
+Encoded 339968/500000
+Encoded 350208/500000
+Encoded 360448/500000
+Encoded 370688/500000
+Encoded 380928/500000
+Encoded 391168/500000
+Encoded 401408/500000
+Encoded 411648/500000
+Encoded 421888/500000
+Encoded 432128/500000
+Encoded 442368/500000
+Encoded 452608/500000
+Encoded 462848/500000
+Encoded 473088/500000
+Encoded 483328/500000
+Encoded 493568/500000
+Encoded 2048/500000
+Encoded 12288/500000
+Encoded 22528/500000
+Encoded 32768/500000
+Encoded 43008/500000
+Encoded 53248/500000
+Encoded 63488/500000
+Encoded 73728/500000
+Encoded 83968/500000
+Encoded 94208/500000
+Encoded 104448/500000
+Encoded 114688/500000
+Encoded 124928/500000
+Encoded 135168/500000
+Encoded 145408/500000
+Encoded 155648/500000
+Encoded 165888/500000
+Encoded 176128/500000
+Encoded 186368/500000
+Encoded 196608/500000
+Encoded 206848/500000
+Encoded 217088/500000
+Encoded 227328/500000
+Encoded 237568/500000
+Encoded 247808/500000
+Encoded 258048/500000
+Encoded 268288/500000
+Encoded 278528/500000
+Encoded 288768/500000
+Encoded 299008/500000
+Encoded 309248/500000
+Encoded 319488/500000
+Encoded 329728/500000
+Encoded 339968/500000
+Encoded 350208/500000
+Encoded 360448/500000
+Encoded 370688/500000
+Encoded 380928/500000
+Encoded 391168/500000
+Encoded 401408/500000
+Encoded 411648/500000
+Encoded 421888/500000
+Encoded 432128/500000
+Encoded 442368/500000
+Encoded 452608/500000
+Encoded 462848/500000
+Encoded 473088/500000
+Encoded 483328/500000
+Encoded 493568/500000
+Encoded 2048/500000
+Encoded 12288/500000
+Encoded 22528/500000
+Encoded 32768/500000
+Encoded 43008/500000
+Encoded 53248/500000
+Encoded 63488/500000
+Encoded 73728/500000
+Encoded 83968/500000
+Encoded 94208/500000
+Encoded 104448/500000
+Encoded 114688/500000
+Encoded 124928/500000
+Encoded 135168/500000
+Encoded 145408/500000
+Encoded 155648/500000
+Encoded 165888/500000
+Encoded 176128/500000
+Encoded 186368/500000
+Encoded 196608/500000
+Encoded 206848/500000
+Encoded 217088/500000
+Encoded 227328/500000
+Encoded 237568/500000
+Encoded 247808/500000
+Encoded 258048/500000
+Encoded 268288/500000
+Encoded 278528/500000
+Encoded 288768/500000
+Encoded 299008/500000
+Encoded 309248/500000
+Encoded 319488/500000
+Encoded 329728/500000
+Encoded 339968/500000
+Encoded 350208/500000
+Encoded 360448/500000
+Encoded 370688/500000
+Encoded 380928/500000
+Encoded 391168/500000
+Encoded 401408/500000
+Encoded 411648/500000
+Encoded 421888/500000
+Encoded 432128/500000
+Encoded 442368/500000
+Encoded 452608/500000
+Encoded 462848/500000
+Encoded 473088/500000
+Encoded 483328/500000
+Encoded 493568/500000
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:06<00:18,  6.18s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:17<00:18,  9.12s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:29<00:10, 10.56s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:44<00:00, 12.12s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:44<00:00, 11.04s/it]
+Judged 4/685 new pairs
+Judged 44/685 new pairs
+Judged 84/685 new pairs
+Judged 124/685 new pairs
+Judged 164/685 new pairs
+Judged 204/685 new pairs
+Judged 244/685 new pairs
+Judged 284/685 new pairs
+Judged 324/685 new pairs
+Judged 364/685 new pairs
+Judged 404/685 new pairs
+Judged 444/685 new pairs
+Judged 484/685 new pairs
+Judged 524/685 new pairs
+Judged 564/685 new pairs
+Judged 604/685 new pairs
+Judged 644/685 new pairs
+Judged 684/685 new pairs
+Dev candidates: ['baseline', '0.8:0.5:0', '0.8:0.5:0.5', '0.8:0.5:1.0', '1.2:0.75:0', '1.2:0.75:0.5', '1.2:0.75:1.0', '1.6:0.75:0', '1.6:0.75:0.5', '1.6:0.75:1.0', '1.2:0.3:0', '1.2:0.3:0.5', '1.2:0.3:1.0', '1.2:1.0:0', '1.2:1.0:0.5', '1.2:1.0:1.0']
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:06<00:18,  6.06s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:22<00:23, 11.93s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:32<00:11, 11.06s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:45<00:00, 12.14s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:45<00:00, 11.48s/it]
+Judged 4/898 new pairs
+Judged 44/898 new pairs
+Judged 84/898 new pairs
+Judged 124/898 new pairs
+Judged 164/898 new pairs
+Judged 204/898 new pairs
+Judged 244/898 new pairs
+Judged 284/898 new pairs
+Judged 324/898 new pairs
+Judged 364/898 new pairs
+Judged 404/898 new pairs
+Judged 444/898 new pairs
+Judged 484/898 new pairs
+Judged 524/898 new pairs
+Judged 564/898 new pairs
+Judged 604/898 new pairs
+Judged 644/898 new pairs
+Judged 684/898 new pairs
+Judged 724/898 new pairs
+Judged 764/898 new pairs
+Judged 804/898 new pairs
+Judged 844/898 new pairs
+Judged 884/898 new pairs
+Dev candidates: ['encoder', 'alternative_encoder', 'third_encoder']
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:06<00:18,  6.32s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:12<00:11,  5.99s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:18<00:06,  6.15s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:27<00:00,  7.39s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:27<00:00,  6.93s/it]
+Judged 4/80 new pairs
+Judged 44/80 new pairs
+Dev candidates: ['rrf_10', 'rrf_30', 'rrf_60', 'rrf_100', 'convex_0.1', 'convex_0.25', 'convex_0.5', 'convex_0.75', 'convex_0.9', 'adaptive']
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:12,  4.29s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:09<00:09,  4.85s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:17<00:06,  6.08s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:21<00:00,  5.29s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:21<00:00,  5.29s/it]
+Judged 4/152 new pairs
+Judged 44/152 new pairs
+Judged 84/152 new pairs
+Judged 124/152 new pairs
+Dev candidates: ['10', '20', '50', '100']
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:12,  4.22s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:13<00:14,  7.40s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:19<00:06,  6.45s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:22<00:00,  5.34s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:22<00:00,  5.70s/it]
+Judged 4/332 new pairs
+Judged 44/332 new pairs
+Judged 84/332 new pairs
+Judged 124/332 new pairs
+Judged 164/332 new pairs
+Judged 204/332 new pairs
+Judged 244/332 new pairs
+Judged 284/332 new pairs
+Judged 324/332 new pairs
+Dev candidates: ['1', '4', '8', '16', '32', '64']
+SPLADE 1024/500000
+SPLADE 11264/500000
+SPLADE 21504/500000
+SPLADE 31744/500000
+SPLADE 41984/500000
+SPLADE 52224/500000
+SPLADE 62464/500000
+SPLADE 72704/500000
+SPLADE 82944/500000
+SPLADE 93184/500000
+SPLADE 103424/500000
+SPLADE 113664/500000
+SPLADE 123904/500000
+SPLADE 134144/500000
+SPLADE 144384/500000
+SPLADE 154624/500000
+SPLADE 164864/500000
+SPLADE 175104/500000
+SPLADE 185344/500000
+SPLADE 195584/500000
+SPLADE 205824/500000
+SPLADE 216064/500000
+SPLADE 226304/500000
+SPLADE 236544/500000
+SPLADE 246784/500000
+SPLADE 257024/500000
+SPLADE 267264/500000
+SPLADE 277504/500000
+SPLADE 287744/500000
+SPLADE 297984/500000
+SPLADE 308224/500000
+SPLADE 318464/500000
+SPLADE 328704/500000
+SPLADE 338944/500000
+SPLADE 349184/500000
+SPLADE 359424/500000
+SPLADE 369664/500000
+SPLADE 379904/500000
+SPLADE 390144/500000
+SPLADE 400384/500000
+SPLADE 410624/500000
+SPLADE 420864/500000
+SPLADE 431104/500000
+SPLADE 441344/500000
+SPLADE 451584/500000
+SPLADE 461824/500000
+SPLADE 472064/500000
+SPLADE 482304/500000
+SPLADE 492544/500000
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.33s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:05<00:05,  2.65s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:10<00:03,  3.65s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:12<00:00,  3.05s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:12<00:00,  3.04s/it]
+Judged 4/2375 new pairs
+Judged 44/2375 new pairs
+Judged 84/2375 new pairs
+Judged 124/2375 new pairs
+Judged 164/2375 new pairs
+Judged 204/2375 new pairs
+Judged 244/2375 new pairs
+Judged 284/2375 new pairs
+Judged 324/2375 new pairs
+Judged 364/2375 new pairs
+Judged 404/2375 new pairs
+Judged 444/2375 new pairs
+Judged 484/2375 new pairs
+Judged 524/2375 new pairs
+Judged 564/2375 new pairs
+Judged 604/2375 new pairs
+Judged 644/2375 new pairs
+Judged 684/2375 new pairs
+Judged 724/2375 new pairs
+Judged 764/2375 new pairs
+Judged 804/2375 new pairs
+Judged 844/2375 new pairs
+Judged 884/2375 new pairs
+Judged 924/2375 new pairs
+Judged 964/2375 new pairs
+Judged 1004/2375 new pairs
+Judged 1044/2375 new pairs
+Judged 1084/2375 new pairs
+Judged 1124/2375 new pairs
+Judged 1164/2375 new pairs
+Judged 1204/2375 new pairs
+Judged 1244/2375 new pairs
+Judged 1284/2375 new pairs
+Judged 1324/2375 new pairs
+Judged 1364/2375 new pairs
+Judged 1404/2375 new pairs
+Judged 1444/2375 new pairs
+Judged 1484/2375 new pairs
+Judged 1524/2375 new pairs
+Judged 1564/2375 new pairs
+Judged 1604/2375 new pairs
+Judged 1644/2375 new pairs
+Judged 1684/2375 new pairs
+Judged 1724/2375 new pairs
+Judged 1764/2375 new pairs
+Judged 1804/2375 new pairs
+Judged 1844/2375 new pairs
+Judged 1884/2375 new pairs
+Judged 1924/2375 new pairs
+Judged 1964/2375 new pairs
+Judged 2004/2375 new pairs
+Judged 2044/2375 new pairs
+Judged 2084/2375 new pairs
+Judged 2124/2375 new pairs
+Judged 2164/2375 new pairs
+Judged 2204/2375 new pairs
+Judged 2244/2375 new pairs
+Judged 2284/2375 new pairs
+Judged 2324/2375 new pairs
+Judged 2364/2375 new pairs
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:26<00:26, 26.28s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:26<00:00, 13.14s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  7.00s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.99s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.85s/it]
+Judged 8/901 new pairs
+Judged 88/901 new pairs
+Judged 168/901 new pairs
+Judged 248/901 new pairs
+Judged 328/901 new pairs
+Judged 408/901 new pairs
+Judged 488/901 new pairs
+Judged 568/901 new pairs
+Judged 648/901 new pairs
+Judged 728/901 new pairs
+Judged 808/901 new pairs
+Judged 888/901 new pairs
+Benchmark ready; evaluating systems
+ANN nlist: ivf 500000 {'nlist': 128, 'nprobe': 64}
+ANN nlist: ivf 500000 {'nlist': 256, 'nprobe': 64}
+ANN nlist: ivf 500000 {'nlist': 512, 'nprobe': 64}
+ANN nlist: ivf 500000 {'nlist': 1024, 'nprobe': 64}
+ANN compression: pq 500000 {'m': 8, 'ks': 256}
+ANN compression: pq 500000 {'m': 16, 'ks': 256}
+ANN compression: pq 500000 {'m': 32, 'ks': 16}
+ANN compression: pq 500000 {'m': 32, 'ks': 64}
+ANN compression: pq 500000 {'m': 32, 'ks': 256}
+ANN compression: pq 500000 {'m': 64, 'ks': 256}
+ANN compression: ivfpq 500000 {'nlist': 256, 'nprobe': 64, 'm': 8, 'ks': 256}
+ANN compression: ivfpq 500000 {'nlist': 256, 'nprobe': 64, 'm': 16, 'ks': 256}
+ANN compression: ivfpq 500000 {'nlist': 256, 'nprobe': 64, 'm': 32, 'ks': 16}
+ANN compression: ivfpq 500000 {'nlist': 256, 'nprobe': 64, 'm': 32, 'ks': 64}
+ANN compression: ivfpq 500000 {'nlist': 256, 'nprobe': 64, 'm': 64, 'ks': 256}
+Encoded 2048/500000
+Encoded 12288/500000
+Encoded 22528/500000
+Encoded 32768/500000
+Encoded 43008/500000
+Encoded 53248/500000
+Encoded 63488/500000
+Encoded 73728/500000
+Encoded 83968/500000
+Encoded 94208/500000
+Encoded 104448/500000
+Encoded 114688/500000
+Encoded 124928/500000
+Encoded 135168/500000
+Encoded 145408/500000
+Encoded 155648/500000
+Encoded 165888/500000
+Encoded 176128/500000
+Encoded 186368/500000
+Encoded 196608/500000
+Encoded 206848/500000
+Encoded 217088/500000
+Encoded 227328/500000
+Encoded 237568/500000
+Encoded 247808/500000
+Encoded 258048/500000
+Encoded 268288/500000
+Encoded 278528/500000
+Encoded 288768/500000
+Encoded 299008/500000
+Encoded 309248/500000
+Encoded 319488/500000
+Encoded 329728/500000
+Encoded 339968/500000
+Encoded 350208/500000
+Encoded 360448/500000
+Encoded 370688/500000
+Encoded 380928/500000
+Encoded 391168/500000
+Encoded 401408/500000
+Encoded 411648/500000
+Encoded 421888/500000
+Encoded 432128/500000
+Encoded 442368/500000
+Encoded 452608/500000
+Encoded 462848/500000
+Encoded 473088/500000
+Encoded 483328/500000
+Encoded 493568/500000
+ANN scaling: flat 10000 {}
+ANN scaling: ivf 10000 {'nlist': 256, 'nprobe': 64}
+ANN scaling: pq 10000 {'m': 32, 'ks': 256}
+ANN scaling: ivfpq 10000 {'nlist': 256, 'nprobe': 64, 'm': 32, 'ks': 256}
+ANN scaling: flat 50000 {}
+ANN scaling: ivf 50000 {'nlist': 256, 'nprobe': 64}
+ANN scaling: pq 50000 {'m': 32, 'ks': 256}
+ANN scaling: ivfpq 50000 {'nlist': 256, 'nprobe': 64, 'm': 32, 'ks': 256}
+ANN scaling: flat 100000 {}
+ANN scaling: ivf 100000 {'nlist': 256, 'nprobe': 64}
+ANN scaling: pq 100000 {'m': 32, 'ks': 256}
+ANN scaling: ivfpq 100000 {'nlist': 256, 'nprobe': 64, 'm': 32, 'ks': 256}
+ANN scaling: flat 250000 {}
+ANN scaling: ivf 250000 {'nlist': 256, 'nprobe': 64}
+ANN scaling: pq 250000 {'m': 32, 'ks': 256}
+ANN scaling: ivfpq 250000 {'nlist': 256, 'nprobe': 64, 'm': 32, 'ks': 256}
+ANN scaling: flat 500000 {}
+ANN scaling: ivf 500000 {'nlist': 256, 'nprobe': 64}
+ANN scaling: pq 500000 {'m': 32, 'ks': 256}
+ANN scaling: ivfpq 500000 {'nlist': 256, 'nprobe': 64, 'm': 32, 'ks': 256}
+{'bm25': {'ndcg@10': 0.7038307923749133, 'ap': 0.47066410537735365, 'rr': 0.9111507936507937, 'recall@10': 0.3346691484639247, 'judged@10': 1.0, 'p50_ms': 1563.598266500776, 'p95_ms': 2632.377717397867}, 'dense': {'ndcg@10': 0.7636933446917424, 'ap': 0.520543835859386, 'rr': 0.9389285714285713, 'recall@10': 0.3680592935291307, 'judged@10': 1.0, 'p50_ms': 47.46680399875913, 'p95_ms': 48.92631190014072}, 'hybrid': {'ndcg@10': 0.7908457169686082, 'ap': 0.6674719260714403, 'rr': 0.9281111111111112, 'recall@10': 0.378816185538178, 'judged@10': 1.0, 'p50_ms': 3268.7445625015243, 'p95_ms': 4856.878903148208}, 'bm25_ce': {'ndcg@10': 0.7378950808623026, 'ap': 0.496532242833568, 'rr': 0.9221587301587302, 'recall@10': 0.34377231001937153, 'judged@10': 1.0, 'p50_ms': 3293.5161030000017, 'p95_ms': 4968.054060050417}, 'dense_ce': {'ndcg@10': 0.7807406649516784, 'ap': 0.5313435419795004, 'rr': 0.9525, 'recall@10': 0.3680592935291307, 'judged@10': 1.0, 'p50_ms': 104.53508049977245, 'p95_ms': 120.73191535346268}, 'hybrid_ce': {'ndcg@10': 0.7986297340943477, 'ap': 0.6725364371670459, 'rr': 0.9440000000000001, 'recall@10': 0.378816185538178, 'judged@10': 1.0, 'p50_ms': 3319.839089999732, 'p95_ms': 4919.685625697093}, 'hybrid_convex': {'ndcg@10': 0.7872136485880935, 'ap': 0.6904588022486496, 'rr': 0.9534583333333333, 'recall@10': 0.37281957080927747, 'judged@10': 1.0, 'p50_ms': 3243.950438001775, 'p95_ms': 4943.131244748292}, 'hybrid_ann': {'ndcg@10': 0.7171193009768569, 'ap': 0.5530015650130173, 'rr': 0.9395, 'recall@10': 0.34227991298867233, 'judged@10': 1.0, 'p50_ms': 3286.6861695001717, 'p95_ms': 5013.607017149116}, 'final': {'ndcg@10': 0.7367015525347851, 'ap': 0.5581961325977199, 'rr': 0.9625, 'recall@10': 0.34227991298867233, 'judged@10': 1.0, 'p50_ms': 3298.6071494997304, 'p95_ms': 4940.986258101111}, 'bm25_tuned': {'ndcg@10': 0.7302374696989021, 'ap': 0.49185995771648294, 'rr': 0.9372539682539682, 'recall@10': 0.34377231001937153, 'judged@10': 1.0, 'p50_ms': 3239.3525845000113, 'p95_ms': 5002.481218802313}, 'splade': {'ndcg@10': 0.7578869603158475, 'ap': 0.5206833904197214, 'rr': 0.9333333333333335, 'recall@10': 0.3711097366186351, 'judged@10': 1.0, 'p50_ms': 29.109555502145668, 'p95_ms': 36.264654947081}, 'splade_dense': {'ndcg@10': 0.7977575585184229, 'ap': 0.6265766938142459, 'rr': 0.9566666666666667, 'recall@10': 0.37833843111112797, 'judged@10': 1.0, 'p50_ms': 85.81208999930823, 'p95_ms': 95.60157745199831}, 'hybrid_colbert': {'ndcg@10': 0.7981118075710804, 'ap': 0.6732715658325381, 'rr': 0.9528333333333333, 'recall@10': 0.378816185538178, 'judged@10': 1.0, 'p50_ms': 3459.9321505011176, 'p95_ms': 5033.777928249583}}

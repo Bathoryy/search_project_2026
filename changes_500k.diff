@@ -1,0 +1,85 @@
+--- old/README.md
++++ new/README.md
+@@ -13,7 +13,7 @@
+ 
+ Если `--snapshot` не указан, скрипт попытается скачать датасет `Cornell-University/arxiv` через kagglehub. На Kaggle проще подключить этот датасет и ZIP проекта как inputs и импортировать `notebooks/kaggle.ipynb`. Включить GPU и Internet, Run All. Для CPU используется `--device cpu`, но локальная LLM на CPU будет медленной. Предобученные нейросети не дообучаются. KMeans обучает центроиды ANN, Qwen выставляет оценки релевантности.
+ 
+-По умолчанию запускается полный эксперимент, а не smoke-тест. В `configs/default.yaml` размер основной выборки 100000 и верхняя граница отдельного корпуса масштабирования 500000. Для основного корпуса требуется не менее 100000 подходящих статей; если версия датасета меньше, используйте более свежий snapshot либо явно измените размер и укажите это в отчёте. Для масштабирования автоматически используется максимум доступных подходящих статей, без дублирования. Размеры вложенных выборок: 10000, 50000, 100000, 250000, 500000 (либо ближайший доступный максимум).
++По умолчанию запускается полный эксперимент, а не smoke-тест. В `configs/default.yaml` размер основной выборки 500000 и верхняя граница отдельного корпуса масштабирования 500000. Для основного корпуса требуется не менее 500000 подходящих статей; если версия датасета меньше, используйте более свежий snapshot либо явно измените размер и укажите это в отчёте. Для масштабирования автоматически используется максимум доступных подходящих статей, без дублирования. Размеры вложенных выборок: 10000, 50000, 100000, 250000, 500000 (либо ближайший доступный максимум).
+ 
+ После первого полного запуска повторить оценку на сохранённой разметке и выбранной конфигурации можно командой:
+ 
+@@ -32,7 +32,7 @@
+ 
+ ## Данные и benchmark
+ 
+-Источник: https://www.kaggle.com/datasets/Cornell-University/arxiv. Отбираются публикации с датой первой версии 2020–2025 включительно и хотя бы одной категорией `cs.LG`, `cs.CL`, `cs.IR`. Один документ = `title + '\n' + abstract`. Публикации выбираются детерминированно по SHA256 от seed и arXiv ID. Основной корпус — первые 100000 по приоритету, масштабируемый корпус — вложенная выборка до 500000. Сохраняются исходные ID, даты, категории, авторы, ссылки и checksum исходного snapshot. Полные тексты статей не требуются. Условия исходного датасета и материалов следует соблюдать, архив не распространяет исходный корпус.
++Источник: https://www.kaggle.com/datasets/Cornell-University/arxiv. Отбираются публикации с датой первой версии 2010–2025 включительно и хотя бы одной категорией из списка cs.LG, cs.CL, cs.IR, cs.AI, cs.CV, cs.NE, stat.ML, cs.RO, cs.SD, cs.MM. Один документ = `title + '\n' + abstract`. Публикации выбираются детерминированно по SHA256 от seed и arXiv ID. Основной корпус — первые 500000 по приоритету, масштабируемый корпус — вложенная выборка до 500000. Сохраняются исходные ID, даты, категории, авторы, ссылки и checksum исходного snapshot. Полные тексты статей не требуются. Условия исходного датасета и материалов следует соблюдать, архив не распространяет исходный корпус.
+ 
+ `data/query_candidates.jsonl`: 150 предложенных информационных потребностей на английском, шесть типов по 25 запросов, 50 Dev / 100 Test. Это LLM-предложенные, а не пользовательские логи. Seed 20260605. Запросы фиксируются до поиска; результаты Test не участвуют в выборе параметров.
+ 
+--- old/configs/default.yaml
++++ new/configs/default.yaml
+@@ -2,7 +2,7 @@
+ data: data
+ output: results
+ snapshot: null
+-corpus_size: 100000
++corpus_size: 500000
+ min_docs: 5000
+ min_queries: 20
+ min_judgments: 10
+--- old/data/README.md
++++ new/data/README.md
+@@ -2,6 +2,6 @@
+ 
+ `query_candidates.jsonl`: 150 предложенных ИИ запросов, шесть типов, 50 Dev / 100 Test. Это не пользовательские логи.
+ 
+-`run.py` создаёт основной корпус из 100000 статей, вложенный корпус масштабирования до 500000 доступных статей, `queries.jsonl`, первоначальные и окончательные qrels, манифесты, кэш разметки и моделей. Для независимого аудита используются оценки второй LLM. Реальных оценок в исходном ZIP нет.
++`run.py` создаёт основной корпус из 500000 статей, вложенный корпус масштабирования до 500000 доступных статей, `queries.jsonl`, первоначальные и окончательные qrels, манифесты, кэш разметки и моделей. Для независимого аудита используются оценки второй LLM. Реальных оценок в исходном ZIP нет.
+ 
+ Источник: https://www.kaggle.com/datasets/Cornell-University/arxiv.
+--- old/report/pdf.py
++++ new/report/pdf.py
+@@ -38,7 +38,7 @@
+         p('SYNTHETIC TEST ONLY. NOT A PROJECT RESULT.', 'Heading2')
+     p(f"Corpus: {meta['document_count']:,} documents; benchmark: {meta['query_count']} queries; seed: {cfg['seed']}.")
+     h('Problem and data')
+-    p('The service retrieves relevant scientific articles from titles and abstracts. The corpus is a deterministic sample of arXiv cs.LG, cs.CL and cs.IR articles first submitted in 2020-2025. The automated benchmark contains proposed queries and pooled LLM relevance judgments, not independent human ground truth.')
++    p('The service retrieves relevant scientific articles from titles and abstracts. The corpus is a deterministic sample of arXiv articles first submitted in 2010-2025 with at least one of cs.LG, cs.CL, cs.IR, cs.AI, cs.CV, cs.NE, stat.ML, cs.RO, cs.SD, cs.MM. The automated benchmark contains proposed queries and pooled LLM relevance judgments, not independent human ground truth.')
+     h('Architecture')
+     selected=result.get('selection',{})
+     fig,ax=plt.subplots(figsize=(7,2.1)); ax.set_xlim(0,10); ax.set_ylim(0,4); ax.axis('off')
+--- old/scripts/prepare_data.py
++++ new/scripts/prepare_data.py
+@@ -6,7 +6,7 @@
+ from src.data import write_jsonl
+ 
+ 
+-def prepare(snapshot,output,size=100000,seed=20260605,scale_size=None):
++def prepare(snapshot,output,size=500000,seed=20260605,scale_size=None):
+     if size<1: raise ValueError('Positive size required')
+     heap=[]; seen=set(); checksum=hashlib.sha256(); limit=max(size,scale_size or size)
+     with open(snapshot,'rb') as f:
+@@ -17,13 +17,13 @@
+             if d in seen: continue
+             seen.add(d)
+             cats=row.get('categories','').split()
+-            if not set(cats)&{'cs.LG','cs.CL','cs.IR'}: continue
++            if not set(cats)&{'cs.LG','cs.CL','cs.IR','cs.AI','cs.CV','cs.NE','stat.ML','cs.RO','cs.SD','cs.MM'}: continue
+             if not row.get('title','').strip() or not row.get('abstract','').strip(): continue
+             versions=row.get('versions',[])
+             if not versions: continue
+             from email.utils import parsedate_to_datetime
+             year=parsedate_to_datetime(versions[0]['created']).year
+-            if not 2020<=year<=2025: continue
++            if not 2010<=year<=2025: continue
+             priority=int.from_bytes(hashlib.sha256(f'{seed}:{d}'.encode()).digest(),'big')
+             item=(-priority,d,{'doc_id':d,'title':' '.join(row['title'].split()),'abstract':' '.join(row['abstract'].split()),'authors':row.get('authors',''),'categories':cats,'year':year,'url':f'https://arxiv.org/abs/{d}'})
+             if len(heap)<limit: heapq.heappush(heap,item)
+@@ -37,4 +37,4 @@
+ 
+ 
+ if __name__=='__main__':
+-    p=argparse.ArgumentParser(); p.add_argument('snapshot'); p.add_argument('--output',default='data/corpus.jsonl'); p.add_argument('--size',type=int,default=100000); a=p.parse_args(); prepare(a.snapshot,a.output,a.size)
++    p=argparse.ArgumentParser(); p.add_argument('snapshot'); p.add_argument('--output',default='data/corpus.jsonl'); p.add_argument('--size',type=int,default=500000); a=p.parse_args(); prepare(a.snapshot,a.output,a.size)
