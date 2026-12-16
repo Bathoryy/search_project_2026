@@ -1,21 +1,9 @@
-"""Check query identifiers and intent descriptions before creating a new pool."""
-from collections import Counter
+import argparse
+from pathlib import Path
+from src.data import read_jsonl,write_jsonl
 
-from src.data import load_queries
-
-
-def prepare_queries():
-    queries = load_queries()
-    for row in queries:
-        for key in ("query_id", "query", "intent"):
-            if not isinstance(row.get(key), str) or not row[key].strip():
-                raise ValueError(f"Пустое поле {key} у запроса {row.get('query_id')}")
-        if any(c.isspace() for c in row["query_id"]):
-            raise ValueError(f"Пробелы в query_id: {row['query_id']!r}")
-    return queries
-
-
-if __name__ == "__main__":
-    rows = prepare_queries()
-    print("Запросов", len(rows))
-    print(dict(Counter(row.get("kind", "other") for row in rows)))
+if __name__=='__main__':
+    p=argparse.ArgumentParser(); p.add_argument('--source',default='data/query_candidates.jsonl'); p.add_argument('--output',default='data/queries.jsonl'); p.add_argument('--confirm-reviewed',action='store_true'); a=p.parse_args()
+    if not a.confirm_reviewed: p.error('Review and adapt candidate queries with your team first; then confirm')
+    if Path(a.output).exists(): p.error('Refusing to overwrite existing queries')
+    write_jsonl(a.output,read_jsonl(a.source))

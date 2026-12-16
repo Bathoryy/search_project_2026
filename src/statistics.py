@@ -1,19 +1,12 @@
-"""Paired, two-sided randomization test on per-query retrieval scores."""
-from math import fsum
-from random import Random
+import numpy as np
 
-
-def paired_permutation_test(baseline, candidate, *, trials=10_000, seed=20260605):
-    """Return the mean candidate-minus-baseline change and Monte Carlo p-value."""
-    if not baseline or baseline.keys() != candidate.keys():
-        raise ValueError("Нужен один и тот же непустой набор запросов")
-    if trials < 1:
-        raise ValueError("Число перестановок должно быть положительным")
-    diffs = [candidate[q] - baseline[q] for q in sorted(baseline)]
-    observed = fsum(diffs)
-    rng = Random(seed)
-    extreme = 0
-    for _ in range(trials):
-        shuffled = fsum(d if rng.getrandbits(1) else -d for d in diffs)
-        extreme += abs(shuffled) >= abs(observed)
-    return {"mean_delta": observed / len(diffs), "p_value": (extreme + 1) / (trials + 1)}
+def paired_test(baseline, final, n=10000, seed=20260605):
+    if baseline.keys() != final.keys():
+        raise ValueError('Query sets differ')
+    if not baseline: raise ValueError('Empty query set')
+    delta = np.array([final[q]['ndcg@10']-baseline[q]['ndcg@10'] for q in sorted(baseline)])
+    rng = np.random.default_rng(seed)
+    observed = delta.mean()
+    permuted = (rng.choice([-1,1], size=(n,len(delta)))*delta).mean(axis=1)
+    boot = rng.choice(delta, size=(n,len(delta)), replace=True).mean(axis=1)
+    return {'delta': float(observed), 'p_value': float((1+(abs(permuted)>=abs(observed)-1e-12).sum())/(n+1)), 'ci95': np.quantile(boot,[.025,.975]).tolist()}

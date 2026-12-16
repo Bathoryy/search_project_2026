@@ -1,26 +1,26 @@
-"""Locate low-scoring BM25 queries for manual inspection after judging."""
-import csv
-import json
-from pathlib import Path
+def diagnose(examples, score):
+    messages = []
+    for row in examples:
+        r = row['ranks']
+        if r['hybrid'] is None and r['hybrid_ann'] is None:
+            reason = 'absent from both fused candidate lists'
+        elif r['hybrid'] is not None and r['hybrid_ann'] is None:
+            reason = 'present with exact retrieval but absent after approximate retrieval'
+        elif r['hybrid_ann'] is not None and r['hybrid_ann'] <= 10 and (r['final'] is None or r['final'] > 10):
+            reason = 'top-ten candidate demoted by reranking'
+        else:
+            reason = 'candidate not promoted into the final top ten'
+        messages.append({'doc_id': row['doc_id'], 'observed_pattern': reason})
+    return {'ndcg@10': score, 'rank_diagnostics': messages, 'limitation': 'Rank patterns are evidence, not proof of semantic causes.'}
 
-from src.data import load_queries
 
-
-def lowest_queries(report, k=5):
-    rows = report["bm25"]["per_query"]
-    return sorted(rows, key=lambda qid: (rows[qid]["nDCG@10"], qid))[:k]
-
-
-if __name__ == "__main__":
-    path = Path("results/metrics.json")
-    if not path.exists():
-        raise SystemExit("Сначала запустите python reproduce.py с полной разметкой.")
-    report = json.loads(path.read_text(encoding="utf-8"))
-    queries = {q["query_id"]: q["query"] for q in load_queries()}
-    with open("results/bm25.tsv", encoding="utf-8") as f:
-        top = {r["query_id"]: r["doc_id"] for r in csv.DictReader(f, delimiter="\t")
-               if r["rank"] == "1"}
-    for qid in lowest_queries(report):
-        row = report["bm25"]["per_query"][qid]
-        url = f"https://arxiv.org/abs/{top[qid]}" if qid in top else "Нет совпадений"
-        print(qid, queries[qid], "· nDCG@10", row["nDCG@10"], "·", url)
+def run(queries,qrels,docs,per_query,runs,limit=5):
+    worst=sorted(queries,key=lambda q:(per_query['final'][q['query_id']]['ndcg@10'],q['query_id']))[:limit]; out=[]
+    for q in worst:
+        qid=q['query_id']; grades=qrels[qid]; relevant=sorted((d for d,g in grades.items() if g>0),key=lambda d:(-grades[d],d))
+        top={name:[{'doc_id':d,'grade':grades.get(d),'title':docs[d].split('\n')[0]} for d,_ in r[qid][:10]] for name,r in runs.items()}
+        pos={name:{d:i for i,(d,_) in enumerate(r[qid],1)} for name,r in runs.items()}
+        missing=[d for d in relevant if d not in pos['final'] or pos['final'][d]>10]
+        examples=[{'doc_id':d,'title':docs[d].split('\n')[0],'grade':grades[d],'ranks':{name:p.get(d) for name,p in pos.items()}} for d in missing[:5]]
+        out.append({'query':q,'metrics':{name:r[qid] for name,r in per_query.items()},'top10':top,'missed_relevant':examples,'analysis':diagnose(examples, per_query['final'][qid]['ndcg@10'])})
+    return out

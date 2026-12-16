@@ -1,6 +1,7 @@
-*.jsonl text eol=lf
-*.tsv text eol=lf
-*.json text eol=lf
-*.sha256 text eol=lf
+* text=auto eol=lf
+*.gz binary
+*.idx binary
 *.png binary
-*.csv text eol=lf
+*.pdf binary
+data/*.tsv -text
+data/*.jsonl -text

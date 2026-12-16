@@ -1,28 +1,19 @@
-"""Metrics on a fixed set of judgments. Grade 1 or 2 counts as relevant."""
-from math import log2
+import math
 
 
-def ndcg_at_k(ranking, rels, k=10):
-    def dcg(grades):
-        return sum((2**grade - 1) / log2(i + 1)
-                   for i, grade in enumerate(grades, start=1))
-
-    ideal = dcg(sorted(rels.values(), reverse=True)[:k])
-    return dcg([rels.get(doc, 0) for doc in ranking[:k]]) / ideal if ideal else 0.0
-
-
-def average_precision(ranking, rels):
-    total = sum(g >= 1 for g in rels.values())
-    hits, acc = 0, 0.0
-    for i, doc in enumerate(ranking, 1):
-        if rels.get(doc, 0) >= 1:
-            hits += 1
-            acc += hits / i
-    return acc / total if total else 0.0
-
-
-def reciprocal_rank(ranking, rels):
-    for i, doc in enumerate(ranking, 1):
-        if rels.get(doc, 0) >= 1:
-            return 1.0 / i
-    return 0.0
+def metrics(ranking,qrels,k=10):
+    if k<=0: raise ValueError('k must be positive')
+    ids=list(dict.fromkeys(d for d,_ in ranking))
+    grades=[qrels.get(d,0) for d in ids[:k]]
+    ideal=sorted(qrels.values(),reverse=True)[:k]
+    def dcg(values): return sum((2**g-1)/math.log2(i+2) for i,g in enumerate(values))
+    relevant=sum(g>0 for g in qrels.values())
+    hits=0; ap=0.; rr=0.
+    for i,d in enumerate(ids,1):
+        if qrels.get(d,0)>0:
+            hits+=1; ap+=hits/i
+            if not rr: rr=1/i
+    return {f'ndcg@{k}':dcg(grades)/dcg(ideal) if dcg(ideal) else 0.,
+            'ap':ap/relevant if relevant else 0.,'rr':rr,
+            f'recall@{k}':sum(g>0 for g in grades)/relevant if relevant else 0.,
+            f'judged@{k}':sum(d in qrels for d in ids[:k])/k}

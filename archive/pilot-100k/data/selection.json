@@ -1,0 +1,20 @@
+{
+  "lexical": "1.2:0.3:0.5",
+  "encoder": "third_encoder",
+  "fusion": "adaptive",
+  "depth": 100,
+  "nprobe": 1,
+  "search": {
+    "candidate_k": 100,
+    "depth": 100,
+    "c": 60,
+    "alpha": 0.5,
+    "fusion": "adaptive"
+  },
+  "ann": {
+    "nlist": 256,
+    "nprobe": 1,
+    "m": 32,
+    "ks": 256
+  }
+}

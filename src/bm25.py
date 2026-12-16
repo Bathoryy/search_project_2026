@@ -1,43 +1,40 @@
-"""Okapi BM25 on the hand-built inverted index."""
-import heapq
 import math
-from collections import Counter, defaultdict
-
-from .inverted_index import InvertedIndex, tokenize
+from collections import defaultdict
+from .inverted_index import InvertedIndex, rank, tokenize
 
 
 class BM25:
-    def __init__(self, k1=1.5, b=0.75, title_weight=1):
-        if not math.isfinite(k1) or k1 < 0 or not 0 <= b <= 1:
-            raise ValueError("Expected finite k1 >= 0 and b in [0, 1]")
-        self.k1, self.b, self.title_weight = k1, b, title_weight
-        self.index = None
+    def __init__(self, k1=1.2, b=0.75):
+        if k1 <= 0 or not 0 <= b <= 1:
+            raise ValueError('Invalid BM25 parameters')
+        self.k1, self.b = k1, b
 
     def fit(self, documents):
-        self.index = InvertedIndex(documents, self.title_weight)
-        avg = self.index.avgdl or 1.0
-        self.norm = {
-            doc_id: self.k1 * (1 - self.b + self.b * length / avg)
-            for doc_id, length in self.index.lengths.items()
-        }
+        self.index = InvertedIndex().fit(documents)
         return self
 
-    def idf(self, term):
-        df = len(self.index.postings.get(term, {}))
-        return math.log1p((self.index.n - df + 0.5) / (df + 0.5))
+    def search(self, query, k=100):
+        scores = defaultdict(float)
+        idx = self.index
+        for term in sorted(set(tokenize(query))):
+            posting = idx.postings.get(term, {})
+            df = len(posting)
+            idf = math.log1p((idx.n-df+0.5)/(df+0.5))
+            for doc_id, tf in posting.items():
+                norm = self.k1*(1-self.b+self.b*idx.lengths[doc_id]/idx.avgdl)
+                scores[doc_id] += idf*tf*(self.k1+1)/(tf+norm)
+        return rank(scores,k)
+
+
+class WeightedBM25:
+    def __init__(self, base, title, k1=1.2, b=0.75, title_weight=0):
+        self.body=BM25(k1,b); self.body.index=base.index
+        self.title=BM25(k1,b); self.title.index=title.index
+        self.title_weight=title_weight
 
     def search(self, query, k=100):
-        """Return at most k positive matches as [(doc_id, score), ...]."""
-        if self.index is None:
-            raise RuntimeError("Call fit(documents) before search()")
-        if k <= 0:
-            return []
-        scores = defaultdict(float)
-        for term, qtf in Counter(tokenize(query)).items():
-            postings = self.index.postings.get(term)
-            if not postings:
-                continue
-            weight = self.idf(term) * qtf * (self.k1 + 1)
-            for doc_id, tf in postings.items():
-                scores[doc_id] += weight * tf / (tf + self.norm[doc_id])
-        return heapq.nsmallest(k, scores.items(), key=lambda hit: (-hit[1], hit[0]))
+        scores=dict(self.body.search(query, self.body.index.n))
+        if self.title_weight:
+            for d,s in self.title.search(query,self.title.index.n):
+                scores[d]=scores.get(d,0)+self.title_weight*s
+        return rank(scores,k)

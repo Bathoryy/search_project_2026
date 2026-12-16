@@ -1,43 +1,31 @@
-"""Save first-stage rankings and run a title-to-abstract diagnostic."""
-import csv
+import argparse
+import json
 from pathlib import Path
-from statistics import mean
-
-from scripts.prepare_data import sample_key
+import yaml
+from src.data import load_data,load_qrels,validate
 from src.bm25 import BM25
-from src.data import load_corpus
-from src.metrics import reciprocal_rank
+from src.evaluation import evaluate,summarize
 
 
-def rank(model, queries, name, depth, out_dir):
-    runs = {q["query_id"]: model.search(q["query"], k=depth) for q in queries}
-    with (out_dir / f"{name}.tsv").open("w", encoding="utf-8", newline="\n") as f:
-        f.write("query_id\tdoc_id\trank\tscore\n")
-        for qid, hits in runs.items():
-            for i, (doc, score) in enumerate(hits, 1):
-                f.write(f"{qid}\t{doc}\t{i}\t{score:.10f}\n")
-    return runs
+def load_config(path):
+    with open(path,encoding='utf-8') as f: return yaml.safe_load(f)
 
 
-def check(documents, n=200):
-    # A separate hash namespace avoids reusing the ordering of corpus sampling.
-    items = sorted(documents, key=lambda d: sample_key("diag:" + d["doc_id"]))[:n]
-    model = BM25(title_weight=0).fit(documents)
-    rows = []
-    for doc in items:
-        target = doc["doc_id"]
-        hits = [doc_id for doc_id, _ in model.search(doc["title"], k=100)]
-        rank = hits.index(target) + 1 if target in hits else None
-        rows.append({"doc_id": target, "rank_at_100": rank, "hit1": int(rank == 1),
-                     "hit10": int(target in hits[:10]), "rr100": reciprocal_rank(hits, {target: 1})})
-    return rows
+def build_baseline(cfg,docs): return BM25(**cfg['bm25']).fit(docs)
 
 
-if __name__ == "__main__":
-    results = check(load_corpus())
-    Path("results").mkdir(exist_ok=True)
-    with open("results/diagnostic.csv", "w", encoding="utf-8", newline="") as out:
-        writer = csv.DictWriter(out, fieldnames=results[0], lineterminator="\n")
-        writer.writeheader()
-        writer.writerows(results)
-    print({k: mean(r[k] for r in results) for k in ["hit1", "hit10", "rr100"]})
+def load_benchmark(cfg,qrels_name='qrels.tsv'):
+    docs,queries=load_data(cfg['data']); qrels=load_qrels(Path(cfg['data'])/qrels_name)
+    validate(docs,queries,qrels,cfg['min_docs'],cfg['min_queries'],cfg['min_judgments']); return docs,queries,qrels
+
+
+def save_json(path,value):
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(value,ensure_ascii=False,indent=2),encoding='utf-8')
+
+
+def main():
+    p=argparse.ArgumentParser(); p.add_argument('--config',default='configs/default.yaml'); p.add_argument('--qrels',default='qrels_initial.tsv'); a=p.parse_args(); cfg=load_config(a.config)
+    docs,queries,qrels=load_benchmark(cfg,a.qrels); rows,runs,times=evaluate(build_baseline(cfg,docs),queries,qrels,cfg['search']['candidate_k'])
+    save_json(Path(cfg['output'])/'baseline_cp2.json',{'metrics':summarize(rows),'per_query':rows,'runs':runs,'latency':times,'qrels':a.qrels}); print(summarize(rows))
+
+if __name__=='__main__': main()

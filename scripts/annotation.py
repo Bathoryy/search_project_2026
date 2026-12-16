@@ -1,37 +1,25 @@
-"""Validate graded judgments exported from the blind annotation form."""
 import argparse
 import csv
 from pathlib import Path
-
-from src.data import read_jsonl
-
-
-def load_qrels(path, rows):
-    expected = {(r["query_id"], r["doc_id"]): r["signature"] for r in rows}
-    labels = {}
-    with open(path, encoding="utf-8-sig", newline="") as stream:
-        reader = csv.DictReader(stream, delimiter="\t")
-        for r in reader:
-            pair = r["query_id"], r["doc_id"]
-            if pair in labels or pair not in expected:
-                raise ValueError(f"Дубль или неизвестная пара: {pair}")
-            if r.get("signature") != expected[pair]:
-                raise ValueError(f"Изменились текст, запрос или идентификатор: {pair}")
-            if r.get("relevance") not in {"0", "1", "2"}:
-                raise ValueError(f"Нужна оценка 0, 1 или 2 для {pair}")
-            labels[pair] = int(r["relevance"])
-    if len(labels) != len(expected):
-        raise ValueError(f"Не хватает {len(expected) - len(labels)} оценок для пула")
-    qrels = {}
-    for (qid, did), grade in labels.items():
-        qrels.setdefault(qid, {})[did] = grade
-    return qrels
+from src.data import load_qrels
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("qrels", type=Path, nargs="?", default=Path("data/qrels.tsv"))
-    parser.add_argument("--pool", type=Path, default=Path("results/pool.jsonl"))
-    args = parser.parse_args()
-    labels = load_qrels(args.qrels, read_jsonl(args.pool))
-    print("Запросов", len(labels), "· оценок", sum(map(len, labels.values())))
+def export_judgments(source,destination):
+    rows=[]; seen=set()
+    with open(source,encoding='utf-8',newline='') as f:
+        for row in csv.DictReader(f,delimiter='\t'):
+            pair=(row['query_id'],row['doc_id']); grade=row['relevance'].strip()
+            if grade not in {'0','1','2'} or pair in seen: raise ValueError(f'Invalid/incomplete judgment: {pair}')
+            seen.add(pair); rows.append((*pair,int(grade)))
+    destination = Path(destination)
+    temporary = destination.with_suffix(destination.suffix+'.tmp')
+    with temporary.open('w',encoding='utf-8',newline='') as f:
+        w=csv.writer(f,delimiter='\t'); w.writerow(['query_id','doc_id','relevance']); w.writerows(sorted(rows))
+    temporary.replace(destination)
+    return load_qrels(destination)
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(); p.add_argument('source'); p.add_argument('destination'); p.add_argument('--confirm-human-reviewed',action='store_true'); a=p.parse_args()
+    if not a.confirm_human_reviewed: p.error('Human review required')
+    export_judgments(a.source,a.destination)

@@ -1,30 +1,150 @@
-{"query_id":"q01","kind":"exact","query":"decoupled knowledge distillation","intent":"Раздельная дистилляция целевого класса и остальных классов."}
-{"query_id":"q02","kind":"exact","query":"late interaction neural retrieval ColBERT","intent":"Поиск текстов через позднее взаимодействие токенов, как в ColBERT."}
-{"query_id":"q03","kind":"exact","query":"low rank adaptation of large language models","intent":"Дообучение LLM с помощью низкоранговых адаптеров."}
-{"query_id":"q04","kind":"exact","query":"graph neural networks for molecular property prediction","intent":"Предсказание свойств молекул по графу с помощью GNN."}
-{"query_id":"q05","kind":"exact","query":"denoising diffusion probabilistic models for image generation","intent":"Генерация изображений моделями диффузии с удалением шума."}
-{"query_id":"q06","kind":"semantic","query":"training small models using predictions of larger models","intent":"Меньшая модель учится у большей по предсказаниям учителя."}
-{"query_id":"q07","kind":"semantic","query":"how can a model learn new tasks without forgetting earlier ones","intent":"Методы сохранения навыков при последовательном обучении."}
-{"query_id":"q08","kind":"semantic","query":"find pictures that match a sentence","intent":"Извлечение изображений из коллекции по текстовому описанию, без генерации."}
-{"query_id":"q09","kind":"semantic","query":"how to tell when a chatbot makes up facts","intent":"Обнаружение выдуманных фактов в ответах генеративных моделей."}
-{"query_id":"q10","kind":"semantic","query":"teach a robot by showing it what a human does","intent":"Обучение робота по демонстрациям действий человека."}
-{"query_id":"q11","kind":"comparative","query":"comparing sparse and dense retrieval methods","intent":"Прямое эмпирическое сравнение лексического и плотного поиска информации."}
-{"query_id":"q12","kind":"comparative","query":"vision transformers versus convolutional networks for image classification","intent":"Сравнение ViT и CNN именно в классификации изображений."}
-{"query_id":"q13","kind":"comparative","query":"fine tuning versus in context learning for text classification","intent":"Сопоставление дообучения и обучения в контексте на классификации текстов."}
-{"query_id":"q14","kind":"comparative","query":"diffusion models versus GANs for image synthesis","intent":"Прямое сравнение диффузии и GAN для синтеза изображений."}
-{"query_id":"q15","kind":"comparative","query":"comparison of Adam and SGD generalization","intent":"Сравнение обобщающей способности моделей после обучения Adam и SGD."}
-{"query_id":"q16","kind":"problem","query":"how to improve robustness to noisy labels","intent":"Методы обучения с ошибочными метками классов."}
-{"query_id":"q17","kind":"problem","query":"detecting distribution shifts in deployed machine learning models","intent":"Обнаружение изменения распределения данных при эксплуатации модели."}
-{"query_id":"q18","kind":"problem","query":"reduce hallucinations in retrieval augmented generation","intent":"Снижение фактических ошибок именно в системах RAG."}
-{"query_id":"q19","kind":"problem","query":"speed up autoregressive language model inference","intent":"Снижение задержки генерации текста авторегрессионной моделью."}
-{"query_id":"q20","kind":"problem","query":"how to handle class imbalance in classification","intent":"Методы борьбы с дисбалансом классов в классификации."}
-{"query_id":"q21","kind":"constraints","query":"efficient image classification on low memory mobile devices","intent":"Мобильная классификация изображений с ограниченным объёмом памяти."}
-{"query_id":"q22","kind":"constraints","query":"privacy preserving federated learning with non IID data","intent":"Федеративное обучение одновременно с защитой приватности и неоднородными данными."}
-{"query_id":"q23","kind":"constraints","query":"few shot medical image segmentation with limited annotations","intent":"Сегментация медицинских снимков по малому числу размеченных примеров."}
-{"query_id":"q24","kind":"constraints","query":"real time object detection for autonomous driving at night","intent":"Детекция объектов на дороге ночью в реальном времени."}
-{"query_id":"q25","kind":"constraints","query":"unsupervised domain adaptation for low resource machine translation","intent":"Перенос машинного перевода в новый домен без разметки при дефиците данных."}
-{"query_id":"q26","kind":"broad","query":"evaluation of retrieval augmented generation","intent":"Метрики, наборы данных и протоколы оценки RAG."}
-{"query_id":"q27","kind":"broad","query":"explainable artificial intelligence in healthcare","intent":"Интерпретируемые решения ИИ в медицине."}
-{"query_id":"q28","kind":"broad","query":"self supervised learning for speech recognition","intent":"Самообучение на аудио для распознавания речи."}
-{"query_id":"q29","kind":"broad","query":"fairness in recommender systems","intent":"Справедливость рекомендаций для пользователей или поставщиков."}
-{"query_id":"q30","kind":"broad","query":"uncertainty quantification in deep learning","intent":"Методы количественной оценки неопределённости нейросетей."}
+{"query_id": "q001", "text": "Masked language modeling for multilingual encoders", "type": "exact", "split": "dev"}
+{"query_id": "q002", "text": "Diffusion probabilistic models", "type": "exact", "split": "dev"}
+{"query_id": "q003", "text": "Rotary positional embeddings", "type": "exact", "split": "dev"}
+{"query_id": "q004", "text": "Contrastive predictive coding", "type": "exact", "split": "dev"}
+{"query_id": "q005", "text": "Graph neural networks oversmoothing", "type": "exact", "split": "dev"}
+{"query_id": "q006", "text": "Direct preference optimization", "type": "exact", "split": "dev"}
+{"query_id": "q007", "text": "Masked autoencoders", "type": "exact", "split": "dev"}
+{"query_id": "q008", "text": "Learning to rank with LambdaMART", "type": "exact", "split": "dev"}
+{"query_id": "q009", "text": "Low-rank adaptation of language models", "type": "exact", "split": "dev"}
+{"query_id": "q010", "text": "Decoupled knowledge distillation", "type": "exact", "split": "test"}
+{"query_id": "q011", "text": "SPLADE sparse lexical expansion", "type": "exact", "split": "test"}
+{"query_id": "q012", "text": "Conformal prediction", "type": "exact", "split": "test"}
+{"query_id": "q013", "text": "Mixture of experts routing", "type": "exact", "split": "test"}
+{"query_id": "q014", "text": "Speculative decoding", "type": "exact", "split": "test"}
+{"query_id": "q015", "text": "Federated averaging", "type": "exact", "split": "test"}
+{"query_id": "q016", "text": "Gradient checkpointing", "type": "exact", "split": "test"}
+{"query_id": "q017", "text": "Retrieval augmented generation", "type": "exact", "split": "test"}
+{"query_id": "q018", "text": "Sentence level machine translation evaluation", "type": "exact", "split": "test"}
+{"query_id": "q019", "text": "Reciprocal rank fusion for hybrid search", "type": "exact", "split": "test"}
+{"query_id": "q020", "text": "ColBERT late interaction", "type": "exact", "split": "test"}
+{"query_id": "q021", "text": "Contrastive learning of sentence embeddings", "type": "exact", "split": "test"}
+{"query_id": "q022", "text": "FlashAttention for transformers", "type": "exact", "split": "test"}
+{"query_id": "q023", "text": "Product quantization for vector retrieval", "type": "exact", "split": "test"}
+{"query_id": "q024", "text": "Continual learning with replay", "type": "exact", "split": "test"}
+{"query_id": "q025", "text": "Parameter efficient fine tuning", "type": "exact", "split": "test"}
+{"query_id": "q026", "text": "How can text generation be made faster by predicting several tokens at once?", "type": "semantic", "split": "dev"}
+{"query_id": "q027", "text": "How to find relevant texts when they use different words from the query?", "type": "semantic", "split": "dev"}
+{"query_id": "q028", "text": "How can a model remember previous tasks while learning new ones?", "type": "semantic", "split": "dev"}
+{"query_id": "q029", "text": "How can a language model find evidence spread across several documents?", "type": "semantic", "split": "dev"}
+{"query_id": "q030", "text": "How can a classifier learn useful features before labels are available?", "type": "semantic", "split": "dev"}
+{"query_id": "q031", "text": "How can a model correct errors in its own generated answers?", "type": "semantic", "split": "dev"}
+{"query_id": "q032", "text": "How can a model reason over a long sequence without attending to every token?", "type": "semantic", "split": "dev"}
+{"query_id": "q033", "text": "How can a search engine discover relevant documents that never mention the query words?", "type": "semantic", "split": "dev"}
+{"query_id": "q034", "text": "How can language models learn from only a few examples?", "type": "semantic", "split": "dev"}
+{"query_id": "q035", "text": "How can a model identify whether a text was written by another model?", "type": "semantic", "split": "test"}
+{"query_id": "q036", "text": "How can a system retrieve information in a language different from the question?", "type": "semantic", "split": "test"}
+{"query_id": "q037", "text": "How can a model use a small number of trainable weights to adapt to a new domain?", "type": "semantic", "split": "test"}
+{"query_id": "q038", "text": "How can a small model learn from a larger trained model?", "type": "semantic", "split": "test"}
+{"query_id": "q039", "text": "How can a model avoid revealing examples from its training set?", "type": "semantic", "split": "test"}
+{"query_id": "q040", "text": "How can a system align words in a sentence and its translation?", "type": "semantic", "split": "test"}
+{"query_id": "q041", "text": "How can a neural network decide when it should abstain from answering?", "type": "semantic", "split": "test"}
+{"query_id": "q042", "text": "How can a system represent a document with multiple vectors instead of one?", "type": "semantic", "split": "test"}
+{"query_id": "q043", "text": "How can a search engine combine keyword matching with meaning?", "type": "semantic", "split": "test"}
+{"query_id": "q044", "text": "How can models learn from feedback about which answers people prefer?", "type": "semantic", "split": "test"}
+{"query_id": "q045", "text": "How can a model learn from data stored on separate devices?", "type": "semantic", "split": "test"}
+{"query_id": "q046", "text": "How to make a classifier recognize examples from unseen classes?", "type": "semantic", "split": "test"}
+{"query_id": "q047", "text": "How can a model update factual knowledge without retraining from scratch?", "type": "semantic", "split": "test"}
+{"query_id": "q048", "text": "How to reduce the memory required for searching millions of embeddings?", "type": "semantic", "split": "test"}
+{"query_id": "q049", "text": "How can training focus on examples that are difficult to distinguish?", "type": "semantic", "split": "test"}
+{"query_id": "q050", "text": "How can search results avoid showing near-identical articles?", "type": "semantic", "split": "test"}
+{"query_id": "q051", "text": "Comparison of contrastive and generative text representation learning", "type": "comparison", "split": "dev"}
+{"query_id": "q052", "text": "Comparison of graph neural networks and transformer models on graph tasks", "type": "comparison", "split": "dev"}
+{"query_id": "q053", "text": "Comparing approximate search by clustering and graph traversal", "type": "comparison", "split": "dev"}
+{"query_id": "q054", "text": "Comparing zero-shot and few-shot prompting in text classification", "type": "comparison", "split": "dev"}
+{"query_id": "q055", "text": "Comparing supervised and self-supervised pretraining for classification", "type": "comparison", "split": "dev"}
+{"query_id": "q056", "text": "Comparing multilingual and monolingual encoders for cross-language retrieval", "type": "comparison", "split": "dev"}
+{"query_id": "q057", "text": "Dense versus late interaction retrieval on passage ranking", "type": "comparison", "split": "dev"}
+{"query_id": "q058", "text": "Comparing lexical and semantic search on technical documents", "type": "comparison", "split": "dev"}
+{"query_id": "q059", "text": "Prompt tuning versus LoRA for domain adaptation", "type": "comparison", "split": "test"}
+{"query_id": "q060", "text": "Comparison of cross-entropy and focal loss on imbalanced datasets", "type": "comparison", "split": "test"}
+{"query_id": "q061", "text": "Comparison of different chunking strategies for document retrieval", "type": "comparison", "split": "test"}
+{"query_id": "q062", "text": "Distillation versus pruning for reducing model size", "type": "comparison", "split": "test"}
+{"query_id": "q063", "text": "Comparison of adapters and full fine-tuning for language models", "type": "comparison", "split": "test"}
+{"query_id": "q064", "text": "Comparison of instruction tuning and reinforcement learning from feedback", "type": "comparison", "split": "test"}
+{"query_id": "q065", "text": "Comparison of greedy decoding and beam search in translation", "type": "comparison", "split": "test"}
+{"query_id": "q066", "text": "Comparison of uncertainty estimation methods for neural networks", "type": "comparison", "split": "test"}
+{"query_id": "q067", "text": "Comparison of lexical query expansion and neural query rewriting", "type": "comparison", "split": "test"}
+{"query_id": "q068", "text": "Comparing retrieval augmented generation with parametric knowledge", "type": "comparison", "split": "test"}
+{"query_id": "q069", "text": "Sparse versus dense retrieval on out-of-domain datasets", "type": "comparison", "split": "test"}
+{"query_id": "q070", "text": "Comparison of human and automatic metrics for text summarization", "type": "comparison", "split": "test"}
+{"query_id": "q071", "text": "Comparison of synthetic negatives and mined hard negatives in retrieval", "type": "comparison", "split": "test"}
+{"query_id": "q072", "text": "Comparison of evaluation metrics for open-domain question answering", "type": "comparison", "split": "test"}
+{"query_id": "q073", "text": "Comparison of bi-encoders and cross-encoders for reranking", "type": "comparison", "split": "test"}
+{"query_id": "q074", "text": "Comparing approximate nearest neighbor methods on recall and latency", "type": "comparison", "split": "test"}
+{"query_id": "q075", "text": "Comparison of synthetic and human relevance judgments", "type": "comparison", "split": "test"}
+{"query_id": "q076", "text": "Improve retrieval under noisy or misspelled queries", "type": "problem", "split": "dev"}
+{"query_id": "q077", "text": "Improve retrieval for rare entities and acronyms", "type": "problem", "split": "dev"}
+{"query_id": "q078", "text": "Measure uncertainty of language model predictions", "type": "problem", "split": "dev"}
+{"query_id": "q079", "text": "Improve robustness of sentence embeddings to domain shift", "type": "problem", "split": "dev"}
+{"query_id": "q080", "text": "Improve translation for low-resource languages", "type": "problem", "split": "dev"}
+{"query_id": "q081", "text": "Improve ranking under changing user interests", "type": "problem", "split": "dev"}
+{"query_id": "q082", "text": "Avoid information leakage in dataset construction", "type": "problem", "split": "dev"}
+{"query_id": "q083", "text": "Reduce redundant results in document ranking", "type": "problem", "split": "dev"}
+{"query_id": "q084", "text": "Estimate reliable confidence scores for generated answers", "type": "problem", "split": "test"}
+{"query_id": "q085", "text": "Reduce hallucinations in retrieval augmented generation", "type": "problem", "split": "test"}
+{"query_id": "q086", "text": "Reduce hallucinated citations in scientific text generation", "type": "problem", "split": "test"}
+{"query_id": "q087", "text": "Improve semantic search for mathematical expressions", "type": "problem", "split": "test"}
+{"query_id": "q088", "text": "Reduce false negatives during contrastive learning", "type": "problem", "split": "test"}
+{"query_id": "q089", "text": "Detect out-of-distribution text inputs", "type": "problem", "split": "test"}
+{"query_id": "q090", "text": "Detect adversarial perturbations in text classification", "type": "problem", "split": "test"}
+{"query_id": "q091", "text": "Detect noisy labels during neural network training", "type": "problem", "split": "test"}
+{"query_id": "q092", "text": "Improve entity linking for ambiguous mentions", "type": "problem", "split": "test"}
+{"query_id": "q093", "text": "Reduce bias in multilingual language model evaluation", "type": "problem", "split": "test"}
+{"query_id": "q094", "text": "Improve retrieval of evidence for multi-hop questions", "type": "problem", "split": "test"}
+{"query_id": "q095", "text": "Reduce computational cost of long context transformers", "type": "problem", "split": "test"}
+{"query_id": "q096", "text": "Prevent training data memorization in neural language models", "type": "problem", "split": "test"}
+{"query_id": "q097", "text": "Improve learning when annotation budgets are small", "type": "problem", "split": "test"}
+{"query_id": "q098", "text": "Train classifiers with highly imbalanced classes", "type": "problem", "split": "test"}
+{"query_id": "q099", "text": "Improve factual consistency in abstractive summarization", "type": "problem", "split": "test"}
+{"query_id": "q100", "text": "Reduce catastrophic forgetting during continual learning", "type": "problem", "split": "test"}
+{"query_id": "q101", "text": "Long document retrieval with short encoder context windows", "type": "constraints", "split": "dev"}
+{"query_id": "q102", "text": "Detecting distribution shifts without labeled target data", "type": "constraints", "split": "dev"}
+{"query_id": "q103", "text": "Neural retrieval for unseen domains without fine-tuning", "type": "constraints", "split": "dev"}
+{"query_id": "q104", "text": "Summarization with explicit source attribution", "type": "constraints", "split": "dev"}
+{"query_id": "q105", "text": "Training text encoders with limited labeled relevance data", "type": "constraints", "split": "dev"}
+{"query_id": "q106", "text": "Few-shot text classification without updating all model parameters", "type": "constraints", "split": "dev"}
+{"query_id": "q107", "text": "Privacy preserving language model training with differential privacy", "type": "constraints", "split": "dev"}
+{"query_id": "q108", "text": "Cross-lingual entity linking without bilingual dictionaries", "type": "constraints", "split": "dev"}
+{"query_id": "q109", "text": "Efficient transformer inference on edge devices", "type": "constraints", "split": "test"}
+{"query_id": "q110", "text": "Retrieval augmented answering with a limited context budget", "type": "constraints", "split": "test"}
+{"query_id": "q111", "text": "Question answering over documents without task-specific supervision", "type": "constraints", "split": "test"}
+{"query_id": "q112", "text": "Document classification with only a handful of labeled examples per class", "type": "constraints", "split": "test"}
+{"query_id": "q113", "text": "Knowledge distillation without access to teacher training data", "type": "constraints", "split": "test"}
+{"query_id": "q114", "text": "Efficient long sequence modeling with linear memory", "type": "constraints", "split": "test"}
+{"query_id": "q115", "text": "Text embeddings that support variable representation sizes", "type": "constraints", "split": "test"}
+{"query_id": "q116", "text": "Search over continuously updated document collections", "type": "constraints", "split": "test"}
+{"query_id": "q117", "text": "Continual learning without storing past training examples", "type": "constraints", "split": "test"}
+{"query_id": "q118", "text": "Text generation with constrained vocabulary or structured output", "type": "constraints", "split": "test"}
+{"query_id": "q119", "text": "Multilingual translation with scarce parallel corpora", "type": "constraints", "split": "test"}
+{"query_id": "q120", "text": "Text retrieval with fewer than one million trainable parameters", "type": "constraints", "split": "test"}
+{"query_id": "q121", "text": "Neural reranking with low query latency", "type": "constraints", "split": "test"}
+{"query_id": "q122", "text": "Federated learning under heterogeneous client data", "type": "constraints", "split": "test"}
+{"query_id": "q123", "text": "Multilingual retrieval without parallel training data", "type": "constraints", "split": "test"}
+{"query_id": "q124", "text": "Learning to rank with implicit click feedback only", "type": "constraints", "split": "test"}
+{"query_id": "q125", "text": "Efficient document retrieval on CPU with limited memory", "type": "constraints", "split": "test"}
+{"query_id": "q126", "text": "Evaluation of retrieval augmented generation", "type": "broad", "split": "dev"}
+{"query_id": "q127", "text": "Neural text summarization", "type": "broad", "split": "dev"}
+{"query_id": "q128", "text": "Question answering over structured data", "type": "broad", "split": "dev"}
+{"query_id": "q129", "text": "Data selection for language model training", "type": "broad", "split": "dev"}
+{"query_id": "q130", "text": "Fairness in information retrieval", "type": "broad", "split": "dev"}
+{"query_id": "q131", "text": "Continual learning in neural networks", "type": "broad", "split": "dev"}
+{"query_id": "q132", "text": "Multilingual sentence representation learning", "type": "broad", "split": "dev"}
+{"query_id": "q133", "text": "Contrastive learning for retrieval", "type": "broad", "split": "dev"}
+{"query_id": "q134", "text": "Scientific document retrieval", "type": "broad", "split": "test"}
+{"query_id": "q135", "text": "Efficient transformer inference", "type": "broad", "split": "test"}
+{"query_id": "q136", "text": "Learning representations for semantic similarity", "type": "broad", "split": "test"}
+{"query_id": "q137", "text": "Conversational search", "type": "broad", "split": "test"}
+{"query_id": "q138", "text": "Reinforcement learning for language models", "type": "broad", "split": "test"}
+{"query_id": "q139", "text": "Knowledge distillation for neural networks", "type": "broad", "split": "test"}
+{"query_id": "q140", "text": "Automatic evaluation of machine translation", "type": "broad", "split": "test"}
+{"query_id": "q141", "text": "Long-context language modeling", "type": "broad", "split": "test"}
+{"query_id": "q142", "text": "Query expansion in information retrieval", "type": "broad", "split": "test"}
+{"query_id": "q143", "text": "Explainability in neural ranking", "type": "broad", "split": "test"}
+{"query_id": "q144", "text": "Hard negative mining for information retrieval", "type": "broad", "split": "test"}
+{"query_id": "q145", "text": "Learning to rank from user feedback", "type": "broad", "split": "test"}
+{"query_id": "q146", "text": "Calibration of neural classification models", "type": "broad", "split": "test"}
+{"query_id": "q147", "text": "Evaluation of large language model reasoning", "type": "broad", "split": "test"}
+{"query_id": "q148", "text": "Uncertainty calibration for language models", "type": "broad", "split": "test"}
+{"query_id": "q149", "text": "Scientific citation recommendation", "type": "broad", "split": "test"}
+{"query_id": "q150", "text": "Unsupervised domain adaptation in NLP", "type": "broad", "split": "test"}

@@ -1,0 +1,5424 @@
+{
+  "sample_size": 901,
+  "agreement": 0.634850166481687,
+  "quadratic_kappa": 0.5273340443317096,
+  "confusion": {
+    "0:0": 198,
+    "2:2": 359,
+    "2:0": 91,
+    "1:2": 59,
+    "1:0": 99,
+    "0:1": 12,
+    "0:2": 42,
+    "1:1": 15,
+    "2:1": 26
+  },
+  "pairs": [
+    {
+      "query_id": "q001",
+      "doc_id": "2502.14786",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "2402.17682",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "2302.02060",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "2503.05500",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "2004.12406",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "2106.05634",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "2004.09571",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "2012.14388",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q001",
+      "doc_id": "1910.11856",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2409.18804",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2205.15463",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2502.20946",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2305.16269",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2406.02827",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2502.06805",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2306.00367",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q002",
+      "doc_id": "2202.05256",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q003",
+      "doc_id": "2109.05644",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q003",
+      "doc_id": "2503.17349",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q003",
+      "doc_id": "2506.09507",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q003",
+      "doc_id": "2511.09146",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q003",
+      "doc_id": "2009.13658",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q003",
+      "doc_id": "2305.04859",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q003",
+      "doc_id": "2409.10291",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q004",
+      "doc_id": "2007.04205",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q004",
+      "doc_id": "2505.14125",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q004",
+      "doc_id": "1905.09272",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q004",
+      "doc_id": "2503.04416",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q005",
+      "doc_id": "2505.16736",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q005",
+      "doc_id": "2306.12640",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q005",
+      "doc_id": "2410.13416",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q005",
+      "doc_id": "2406.02997",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q005",
+      "doc_id": "2510.06066",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2310.03708",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2504.15176",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2402.10958",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2504.14534",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2506.17252",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2405.15065",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2403.04187",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2410.20187",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2502.20847",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2402.10571",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q006",
+      "doc_id": "2404.13846",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2308.12510",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2507.19773",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2401.02764",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2210.04944",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2206.04846",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2511.17372",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2210.11470",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q007",
+      "doc_id": "2411.01916",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q008",
+      "doc_id": "1911.00465",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q008",
+      "doc_id": "2207.08537",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q008",
+      "doc_id": "1407.6089",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q008",
+      "doc_id": "1809.05818",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2308.13111",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2106.09063",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2308.07282",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2505.23808",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2411.18571",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2406.11675",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "1607.08693",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2408.04556",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q009",
+      "doc_id": "2512.00878",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q010",
+      "doc_id": "2411.07483",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q010",
+      "doc_id": "2507.02939",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q010",
+      "doc_id": "2505.19111",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q010",
+      "doc_id": "2203.08679",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q011",
+      "doc_id": "2509.16621",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q011",
+      "doc_id": "2205.04733",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q012",
+      "doc_id": "2005.07972",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q012",
+      "doc_id": "2207.13656",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q012",
+      "doc_id": "2507.10425",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q012",
+      "doc_id": "2405.02634",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q012",
+      "doc_id": "2407.03094",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q013",
+      "doc_id": "2511.13344",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q013",
+      "doc_id": "2306.04073",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q013",
+      "doc_id": "2508.12801",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q013",
+      "doc_id": "2509.25684",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q014",
+      "doc_id": "2402.11131",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q014",
+      "doc_id": "2511.11733",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q014",
+      "doc_id": "2302.01318",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q014",
+      "doc_id": "2505.13254",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q015",
+      "doc_id": "2201.03789",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q015",
+      "doc_id": "2011.06803",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q015",
+      "doc_id": "2406.07800",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q015",
+      "doc_id": "2008.04538",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q016",
+      "doc_id": "2111.11004",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q016",
+      "doc_id": "1911.13214",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q016",
+      "doc_id": "2406.13768",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q016",
+      "doc_id": "2411.19460",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q017",
+      "doc_id": "2502.13019",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q017",
+      "doc_id": "2412.01572",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q017",
+      "doc_id": "2408.02854",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q017",
+      "doc_id": "2502.06864",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q017",
+      "doc_id": "2502.13361",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q017",
+      "doc_id": "2305.15294",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q018",
+      "doc_id": "2504.14804",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q018",
+      "doc_id": "2504.07583",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q018",
+      "doc_id": "2305.13751",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q018",
+      "doc_id": "2305.11142",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q019",
+      "doc_id": "2306.07908",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q019",
+      "doc_id": "2008.03353",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q019",
+      "doc_id": "2509.15588",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q019",
+      "doc_id": "2408.07303",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q020",
+      "doc_id": "2203.13088",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q020",
+      "doc_id": "2504.14903",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q020",
+      "doc_id": "2112.06540",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q021",
+      "doc_id": "2211.06127",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q021",
+      "doc_id": "2305.14299",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q021",
+      "doc_id": "2310.17690",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q021",
+      "doc_id": "2306.09594",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q022",
+      "doc_id": "2205.14135",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q022",
+      "doc_id": "2202.10447",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q022",
+      "doc_id": "2509.25401",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q023",
+      "doc_id": "1704.07355",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q023",
+      "doc_id": "2002.11281",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q023",
+      "doc_id": "1712.02912",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q024",
+      "doc_id": "2404.10984",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q024",
+      "doc_id": "2103.04066",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q024",
+      "doc_id": "2105.08595",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q024",
+      "doc_id": "1810.12069",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q025",
+      "doc_id": "2411.16775",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q025",
+      "doc_id": "2311.17112",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q025",
+      "doc_id": "2401.04679",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q025",
+      "doc_id": "2506.21119",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q025",
+      "doc_id": "2305.15212",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q025",
+      "doc_id": "2411.15831",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2210.13304",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2502.17817",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2512.21323",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2511.05578",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2505.14827",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2507.11538",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2109.12487",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2412.07961",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q026",
+      "doc_id": "2410.17584",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "1906.07591",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "2210.09179",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "2102.06762",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "1812.09221",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "2201.06592",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "1704.08352",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "1608.06656",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "1809.02407",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "2202.01178",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q027",
+      "doc_id": "1303.0667",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2305.09731",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2502.10966",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "1904.10644",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2411.05846",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2410.14387",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2005.05080",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "1811.06145",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2112.05095",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2505.17638",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2404.00901",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "2002.08165",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q028",
+      "doc_id": "1706.08840",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2406.12641",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2505.22787",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "1503.04723",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "1710.06481",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2508.06495",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2109.06022",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2007.09757",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2102.04205",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2506.21589",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "1511.03962",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "1410.8149",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q029",
+      "doc_id": "2305.13534",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "1512.00517",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "2210.06812",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "2006.07529",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "2208.01483",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "2007.05305",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "1703.09911",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "2010.13175",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "1910.06535",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "1406.0281",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "2006.13491",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q030",
+      "doc_id": "2004.14309",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2309.09401",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2211.13252",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2311.11815",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2103.14712",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2507.02778",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2005.05754",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2504.04022",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2401.07301",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2312.00567",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2211.00053",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2407.05015",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2307.02394",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q031",
+      "doc_id": "2210.06748",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2505.22107",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2305.01625",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2410.06396",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2302.04181",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2502.12067",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2305.04493",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2512.10080",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "1105.3833",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2305.12254",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2505.18642",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2503.16419",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q032",
+      "doc_id": "2506.02536",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "2206.03474",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "2209.06584",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "2201.08721",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "2007.15731",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "1904.08375",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "2008.03917",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "1510.00618",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "2310.09508",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "2201.06592",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q033",
+      "doc_id": "1908.02451",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2403.03861",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2311.01955",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2412.02906",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "1911.04336",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2008.06239",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2402.11349",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2307.04114",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2409.19808",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "2309.08590",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q034",
+      "doc_id": "1706.08249",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q035",
+      "doc_id": "2510.21958",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q035",
+      "doc_id": "1806.03987",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q035",
+      "doc_id": "2505.15337",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q035",
+      "doc_id": "2406.13049",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q035",
+      "doc_id": "2405.14385",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q035",
+      "doc_id": "1912.10204",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q036",
+      "doc_id": "1905.12786",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q036",
+      "doc_id": "2304.13301",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q036",
+      "doc_id": "2209.10063",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q036",
+      "doc_id": "2406.05733",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q036",
+      "doc_id": "2005.04611",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q036",
+      "doc_id": "2412.17942",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q037",
+      "doc_id": "2402.04964",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q037",
+      "doc_id": "2307.16651",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q037",
+      "doc_id": "2112.08786",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q037",
+      "doc_id": "2402.10639",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q037",
+      "doc_id": "2009.02814",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q037",
+      "doc_id": "2106.13474",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q038",
+      "doc_id": "2104.11390",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q038",
+      "doc_id": "2406.07337",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q038",
+      "doc_id": "2009.07118",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q038",
+      "doc_id": "2408.15138",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q038",
+      "doc_id": "2510.02375",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q038",
+      "doc_id": "2507.16001",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q039",
+      "doc_id": "1808.08294",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q039",
+      "doc_id": "1804.08529",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q039",
+      "doc_id": "2207.00099",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q039",
+      "doc_id": "2408.15450",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q039",
+      "doc_id": "2311.09579",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q039",
+      "doc_id": "2410.03429",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q040",
+      "doc_id": "2012.07162",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q040",
+      "doc_id": "2211.16934",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q040",
+      "doc_id": "1805.04871",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q040",
+      "doc_id": "2509.04041",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q040",
+      "doc_id": "1906.02782",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q040",
+      "doc_id": "1409.8581",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q041",
+      "doc_id": "2409.00706",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q041",
+      "doc_id": "2107.11277",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q041",
+      "doc_id": "2502.03391",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q041",
+      "doc_id": "1911.11253",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q041",
+      "doc_id": "2211.10564",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q041",
+      "doc_id": "2507.16199",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q042",
+      "doc_id": "1611.01259",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q042",
+      "doc_id": "2111.08366",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q042",
+      "doc_id": "2504.02132",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q042",
+      "doc_id": "1507.07998",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q042",
+      "doc_id": "2509.23861",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q043",
+      "doc_id": "2001.10781",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q043",
+      "doc_id": "2403.00807",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q043",
+      "doc_id": "1807.07966",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q043",
+      "doc_id": "2305.00194",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q043",
+      "doc_id": "1908.02451",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q044",
+      "doc_id": "2503.17338",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q044",
+      "doc_id": "2506.13583",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q044",
+      "doc_id": "2410.14632",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q044",
+      "doc_id": "2512.03208",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q044",
+      "doc_id": "2510.11144",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q044",
+      "doc_id": "2307.12975",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q044",
+      "doc_id": "1901.03491",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "1809.02383",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "2403.01438",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "2103.08472",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "2105.00872",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "2212.00824",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "2306.10388",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "2001.01523",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q045",
+      "doc_id": "2201.10382",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q046",
+      "doc_id": "2012.00220",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q046",
+      "doc_id": "2210.04144",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q046",
+      "doc_id": "2107.07497",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q046",
+      "doc_id": "2104.12276",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q046",
+      "doc_id": "2410.16386",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q047",
+      "doc_id": "2410.01380",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q047",
+      "doc_id": "2407.13048",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q047",
+      "doc_id": "1909.13838",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q047",
+      "doc_id": "2109.08266",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q047",
+      "doc_id": "2104.08164",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q047",
+      "doc_id": "2312.05497",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q048",
+      "doc_id": "2204.02906",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q048",
+      "doc_id": "2103.06124",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q048",
+      "doc_id": "2401.04408",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q048",
+      "doc_id": "1806.03621",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q048",
+      "doc_id": "2208.08004",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q048",
+      "doc_id": "1904.10631",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q049",
+      "doc_id": "2301.13670",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q049",
+      "doc_id": "2004.09034",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q049",
+      "doc_id": "2310.14561",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q049",
+      "doc_id": "2112.03508",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q049",
+      "doc_id": "2010.04592",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q049",
+      "doc_id": "2107.00440",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q050",
+      "doc_id": "1709.09836",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q050",
+      "doc_id": "2308.04689",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q050",
+      "doc_id": "1811.10969",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q050",
+      "doc_id": "1805.11867",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q050",
+      "doc_id": "1911.11473",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q050",
+      "doc_id": "2003.04981",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2202.06417",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2502.01507",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2206.00212",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2205.14690",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2003.02234",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2306.11879",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2212.09170",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q051",
+      "doc_id": "2506.09781",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2502.16533",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2506.22084",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "1902.09113",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2408.05425",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2411.12732",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2406.19249",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2302.04181",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2210.00367",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q052",
+      "doc_id": "2004.06338",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "2206.11408",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "1603.09320",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "2405.13795",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "2201.09676",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "1702.05911",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "2204.00824",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "2510.10123",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q053",
+      "doc_id": "2402.00943",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "2210.17541",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "2305.03324",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "2206.13099",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "2507.20036",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "2201.01337",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "2409.13676",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "2212.10391",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q054",
+      "doc_id": "1712.05972",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2209.00314",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2309.02555",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2003.13525",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2208.05838",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2305.09057",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2501.17260",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2409.02751",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q055",
+      "doc_id": "2111.13675",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q056",
+      "doc_id": "2205.14981",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q056",
+      "doc_id": "2505.10089",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q056",
+      "doc_id": "2407.14878",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q056",
+      "doc_id": "2204.02363",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q056",
+      "doc_id": "2207.05737",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q056",
+      "doc_id": "2201.08471",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q056",
+      "doc_id": "2204.02292",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q057",
+      "doc_id": "2404.13950",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q057",
+      "doc_id": "2408.16672",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q057",
+      "doc_id": "2509.06650",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q057",
+      "doc_id": "2205.09707",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q057",
+      "doc_id": "2509.07485",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q057",
+      "doc_id": "2204.08241",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q057",
+      "doc_id": "2110.06612",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "2408.06643",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "2008.08180",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "1204.0258",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "2010.09072",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "2410.00427",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "1310.5597",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "1111.6713",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "1303.1695",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q058",
+      "doc_id": "2407.18940",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q059",
+      "doc_id": "2504.06330",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q059",
+      "doc_id": "2511.19145",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q059",
+      "doc_id": "2405.10216",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q059",
+      "doc_id": "2410.18035",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q059",
+      "doc_id": "2511.03765",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q060",
+      "doc_id": "1911.02855",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q060",
+      "doc_id": "2211.13331",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q060",
+      "doc_id": "2003.03182",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q061",
+      "doc_id": "2506.06313",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q061",
+      "doc_id": "2505.24782",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q061",
+      "doc_id": "1102.3865",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q061",
+      "doc_id": "2506.06339",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q062",
+      "doc_id": "2409.14162",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q062",
+      "doc_id": "2402.00084",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q062",
+      "doc_id": "2305.19549",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q062",
+      "doc_id": "2204.00408",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q062",
+      "doc_id": "1810.10460",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q063",
+      "doc_id": "2512.13855",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q063",
+      "doc_id": "2109.04877",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q063",
+      "doc_id": "2501.07853",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q063",
+      "doc_id": "2403.02370",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q064",
+      "doc_id": "2309.10105",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q064",
+      "doc_id": "2304.08109",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q064",
+      "doc_id": "2112.06018",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q064",
+      "doc_id": "2402.12366",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q064",
+      "doc_id": "2310.13385",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q064",
+      "doc_id": "2305.06176",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q065",
+      "doc_id": "2010.02650",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q065",
+      "doc_id": "2408.05738",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q065",
+      "doc_id": "1909.05023",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q066",
+      "doc_id": "1707.05922",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q066",
+      "doc_id": "2205.03109",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q066",
+      "doc_id": "2006.11631",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q066",
+      "doc_id": "2404.08325",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q066",
+      "doc_id": "2107.07197",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q067",
+      "doc_id": "2103.10474",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q067",
+      "doc_id": "2210.07467",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q067",
+      "doc_id": "2406.18960",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q067",
+      "doc_id": "2108.06010",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q067",
+      "doc_id": "2404.09473",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q068",
+      "doc_id": "2506.05154",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q068",
+      "doc_id": "2508.04057",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q068",
+      "doc_id": "2501.15915",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q068",
+      "doc_id": "2507.01281",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q069",
+      "doc_id": "2501.11628",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q069",
+      "doc_id": "2112.07577",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q069",
+      "doc_id": "2208.03197",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q069",
+      "doc_id": "2012.15156",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q070",
+      "doc_id": "2010.07100",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q070",
+      "doc_id": "2105.06027",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q070",
+      "doc_id": "2305.15044",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q070",
+      "doc_id": "2508.21389",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q071",
+      "doc_id": "2111.03349",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q071",
+      "doc_id": "2411.02404",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q071",
+      "doc_id": "2506.06602",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q071",
+      "doc_id": "2510.13515",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q071",
+      "doc_id": "2108.09335",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q072",
+      "doc_id": "2109.14516",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q072",
+      "doc_id": "2211.07886",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q072",
+      "doc_id": "2401.13170",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q072",
+      "doc_id": "1911.00712",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q073",
+      "doc_id": "2411.11767",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q073",
+      "doc_id": "2412.18800",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q073",
+      "doc_id": "2212.06121",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q073",
+      "doc_id": "2501.17039",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q074",
+      "doc_id": "2111.08566",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q074",
+      "doc_id": "2402.00943",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q074",
+      "doc_id": "2506.03437",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q074",
+      "doc_id": "2006.11285",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q075",
+      "doc_id": "2507.02306",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q075",
+      "doc_id": "2506.17782",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q075",
+      "doc_id": "1612.06136",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q075",
+      "doc_id": "2201.08721",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q075",
+      "doc_id": "2405.07767",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2310.09716",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "1509.05567",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "1902.02586",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2309.03986",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2504.04062",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2211.07843",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2304.03401",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2506.21384",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2007.02620",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q076",
+      "doc_id": "2402.15708",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2312.09806",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2308.03365",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2209.14491",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2406.01197",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2305.11694",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2310.12444",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2108.01204",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2411.08438",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q077",
+      "doc_id": "2410.20088",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2302.09664",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "1912.12628",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2310.12842",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2410.20199",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2107.02845",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2503.12528",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2505.23854",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2305.19187",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q078",
+      "doc_id": "2201.03742",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "2307.03104",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "1910.03375",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "2104.01767",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "2410.07395",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "2104.08420",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "2403.11082",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "1805.01070",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "1809.05375",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q079",
+      "doc_id": "2307.02912",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "2406.13332",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "1610.02633",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "2303.01347",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "1811.08816",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "2409.17747",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "2004.04002",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "2412.20584",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "2006.12124",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q080",
+      "doc_id": "2509.07471",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "2401.12553",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "2208.09577",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "1710.05135",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "2305.15333",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "2206.02470",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "2405.16120",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "1506.00904",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "1901.07555",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q081",
+      "doc_id": "2108.06014",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2102.06826",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2502.06215",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2412.01526",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "1904.05514",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2504.09459",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2010.08762",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2410.23312",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "1909.11605",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2410.19643",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q082",
+      "doc_id": "2201.12383",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "2012.00052",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "2211.10801",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "1910.14424",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "2311.10348",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "2303.14734",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "2504.16711",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "1612.03412",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "2508.18379",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q083",
+      "doc_id": "2406.11678",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q084",
+      "doc_id": "2503.15124",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q084",
+      "doc_id": "2312.03733",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q084",
+      "doc_id": "2405.16802",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q084",
+      "doc_id": "2411.02454",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q084",
+      "doc_id": "2509.25532",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q084",
+      "doc_id": "2004.11490",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q085",
+      "doc_id": "2502.14898",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q085",
+      "doc_id": "2409.15815",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q085",
+      "doc_id": "2510.09733",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q085",
+      "doc_id": "2505.18581",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q085",
+      "doc_id": "2412.05223",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q086",
+      "doc_id": "2502.14898",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q086",
+      "doc_id": "2008.03844",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q086",
+      "doc_id": "2211.08614",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q086",
+      "doc_id": "2503.19848",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q086",
+      "doc_id": "2410.09112",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q087",
+      "doc_id": "2109.08655",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q087",
+      "doc_id": "2501.13959",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q087",
+      "doc_id": "1212.2587",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q087",
+      "doc_id": "2302.09893",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q088",
+      "doc_id": "2509.21573",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q088",
+      "doc_id": "2401.10458",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q088",
+      "doc_id": "2011.11765",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q088",
+      "doc_id": "2110.14189",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q089",
+      "doc_id": "1910.10307",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q089",
+      "doc_id": "2002.12520",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q089",
+      "doc_id": "2203.01097",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q089",
+      "doc_id": "1909.11480",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q089",
+      "doc_id": "2112.11648",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q090",
+      "doc_id": "1704.08006",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q090",
+      "doc_id": "2306.15705",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q090",
+      "doc_id": "2404.02660",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q090",
+      "doc_id": "2109.05695",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q091",
+      "doc_id": "1706.00038",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q091",
+      "doc_id": "2409.06830",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q091",
+      "doc_id": "2012.13435",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q091",
+      "doc_id": "2203.07788",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q091",
+      "doc_id": "1910.01842",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q092",
+      "doc_id": "2507.07108",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q092",
+      "doc_id": "2510.14307",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q092",
+      "doc_id": "2108.13530",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q092",
+      "doc_id": "2205.10498",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q093",
+      "doc_id": "2310.10310",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q093",
+      "doc_id": "2406.14434",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q093",
+      "doc_id": "2210.05619",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q093",
+      "doc_id": "2511.14662",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q094",
+      "doc_id": "2305.14211",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q094",
+      "doc_id": "2308.06431",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q094",
+      "doc_id": "2311.02616",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q094",
+      "doc_id": "2212.10786",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q095",
+      "doc_id": "2412.12465",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q095",
+      "doc_id": "2410.01265",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q095",
+      "doc_id": "2106.16006",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q095",
+      "doc_id": "2208.03646",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q095",
+      "doc_id": "2405.08944",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q096",
+      "doc_id": "2512.11194",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q096",
+      "doc_id": "2402.01865",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q096",
+      "doc_id": "2502.03435",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q096",
+      "doc_id": "2207.00099",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q097",
+      "doc_id": "2112.11914",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q097",
+      "doc_id": "1711.10414",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q097",
+      "doc_id": "2107.10314",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q097",
+      "doc_id": "2205.11320",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q097",
+      "doc_id": "2110.08355",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q098",
+      "doc_id": "2210.08359",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q098",
+      "doc_id": "2510.19463",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q098",
+      "doc_id": "2205.12070",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q098",
+      "doc_id": "2401.12667",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q098",
+      "doc_id": "2201.08528",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q099",
+      "doc_id": "1910.12840",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q099",
+      "doc_id": "2212.10622",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q099",
+      "doc_id": "2402.08581",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q100",
+      "doc_id": "2411.06916",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q100",
+      "doc_id": "2506.19692",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q100",
+      "doc_id": "1910.04112",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q100",
+      "doc_id": "1803.10123",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q100",
+      "doc_id": "2403.05175",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q101",
+      "doc_id": "2004.12297",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q101",
+      "doc_id": "2406.17419",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q101",
+      "doc_id": "2410.03156",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q101",
+      "doc_id": "2505.24782",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q101",
+      "doc_id": "2411.06176",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q101",
+      "doc_id": "2410.06519",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q101",
+      "doc_id": "2402.07440",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2409.13875",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2007.03511",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2412.13394",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2112.07662",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2307.14758",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2503.02583",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2308.07424",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2203.15345",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "1812.04798",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "1812.02824",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q102",
+      "doc_id": "2409.18418",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2106.04612",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2403.15152",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "1604.02426",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2501.04652",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2503.07649",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2501.10834",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2512.23592",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2402.18747",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2506.19733",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2505.06881",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2012.10586",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2401.11509",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q103",
+      "doc_id": "2507.03329",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "2201.11196",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "2106.01518",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "2210.12378",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "2205.13956",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "1808.07913",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "2104.01726",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "1511.04798",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "2408.09735",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q104",
+      "doc_id": "2407.19779",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2405.07513",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2204.10641",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2406.03508",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "1906.00584",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2209.04333",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2212.01071",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2505.18958",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2009.11152",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "1611.09119",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2407.21515",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2305.13058",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q105",
+      "doc_id": "2004.14287",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2306.08892",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2405.14982",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2307.13485",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2305.11442",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2312.06868",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2404.02422",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2410.10454",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q106",
+      "doc_id": "2210.17437",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2304.11336",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2205.01863",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2402.07334",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2404.12730",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2505.15721",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2305.14936",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2409.11663",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q107",
+      "doc_id": "2308.08774",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q108",
+      "doc_id": "2210.12540",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q108",
+      "doc_id": "2501.18750",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q108",
+      "doc_id": "2104.08597",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q108",
+      "doc_id": "2208.03863",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q108",
+      "doc_id": "2102.00395",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q109",
+      "doc_id": "2504.17376",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q109",
+      "doc_id": "2404.07217",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q109",
+      "doc_id": "2401.11851",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q109",
+      "doc_id": "2505.17604",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q110",
+      "doc_id": "2303.00534",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q110",
+      "doc_id": "2410.18050",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q110",
+      "doc_id": "2508.10068",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q110",
+      "doc_id": "2406.16383",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q110",
+      "doc_id": "2407.09014",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q111",
+      "doc_id": "2101.10573",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q111",
+      "doc_id": "2012.04584",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q111",
+      "doc_id": "2202.06080",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q111",
+      "doc_id": "2309.08872",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q111",
+      "doc_id": "1611.01839",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q112",
+      "doc_id": "2004.10793",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q112",
+      "doc_id": "2212.09422",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q112",
+      "doc_id": "2312.06868",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q112",
+      "doc_id": "2012.13751",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q112",
+      "doc_id": "2410.10454",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q113",
+      "doc_id": "2306.06634",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q113",
+      "doc_id": "2502.17717",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q113",
+      "doc_id": "2402.12406",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q113",
+      "doc_id": "2305.05010",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q113",
+      "doc_id": "2310.00258",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q114",
+      "doc_id": "2302.06646",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q114",
+      "doc_id": "2503.14376",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q114",
+      "doc_id": "1804.00857",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q114",
+      "doc_id": "2509.00605",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q115",
+      "doc_id": "2502.02199",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q115",
+      "doc_id": "2312.07802",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q115",
+      "doc_id": "2306.04133",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q115",
+      "doc_id": "1608.04207",
+      "primary": 0,
+      "secondary": 1
+    },
+    {
+      "query_id": "q115",
+      "doc_id": "2212.08765",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q115",
+      "doc_id": "2305.09967",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q116",
+      "doc_id": "1311.5013",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q116",
+      "doc_id": "2412.12330",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q116",
+      "doc_id": "2108.10127",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q116",
+      "doc_id": "2412.14533",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q117",
+      "doc_id": "2406.13653",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q117",
+      "doc_id": "2004.04077",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q117",
+      "doc_id": "2401.16386",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q117",
+      "doc_id": "2203.17269",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q117",
+      "doc_id": "2512.07981",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q117",
+      "doc_id": "2307.00497",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q118",
+      "doc_id": "2306.11485",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q118",
+      "doc_id": "2411.15100",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q118",
+      "doc_id": "2305.13971",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q118",
+      "doc_id": "1412.5903",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q119",
+      "doc_id": "2110.15716",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q119",
+      "doc_id": "1806.09652",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q119",
+      "doc_id": "1210.5517",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q119",
+      "doc_id": "1509.03611",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q120",
+      "doc_id": "2311.11691",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q120",
+      "doc_id": "2208.09847",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q120",
+      "doc_id": "2406.05620",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q120",
+      "doc_id": "2311.07994",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q120",
+      "doc_id": "2502.07972",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q120",
+      "doc_id": "2410.18105",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q121",
+      "doc_id": "1801.03493",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q121",
+      "doc_id": "2511.07555",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q121",
+      "doc_id": "2510.23544",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q121",
+      "doc_id": "2205.04275",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q121",
+      "doc_id": "2501.17039",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q122",
+      "doc_id": "2010.01264",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q122",
+      "doc_id": "2205.06730",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q122",
+      "doc_id": "2402.11505",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q122",
+      "doc_id": "2504.11216",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q122",
+      "doc_id": "2508.12576",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q123",
+      "doc_id": "1710.04087",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q123",
+      "doc_id": "2312.16144",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q123",
+      "doc_id": "2212.10173",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q123",
+      "doc_id": "2409.19961",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q123",
+      "doc_id": "2509.09459",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q124",
+      "doc_id": "2303.04335",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q124",
+      "doc_id": "2401.12553",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q124",
+      "doc_id": "2506.06989",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q124",
+      "doc_id": "2203.17118",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q125",
+      "doc_id": "2510.01149",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q125",
+      "doc_id": "2307.16779",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q125",
+      "doc_id": "2508.03016",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q125",
+      "doc_id": "2201.01614",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q125",
+      "doc_id": "2506.04997",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q125",
+      "doc_id": "2007.10434",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2501.07391",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2409.20075",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2601.04196",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2509.09651",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2502.15604",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2404.08137",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2502.11371",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q126",
+      "doc_id": "2309.01431",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q127",
+      "doc_id": "2209.10492",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q127",
+      "doc_id": "2004.03589",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q127",
+      "doc_id": "1201.2240",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q127",
+      "doc_id": "2404.08685",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q127",
+      "doc_id": "2010.03722",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q127",
+      "doc_id": "1909.03186",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q128",
+      "doc_id": "2105.00811",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q128",
+      "doc_id": "2503.00435",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q128",
+      "doc_id": "2509.09234",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q128",
+      "doc_id": "1601.03541",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q128",
+      "doc_id": "2111.00123",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q128",
+      "doc_id": "2401.15555",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q129",
+      "doc_id": "2501.00654",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q129",
+      "doc_id": "2503.02359",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q129",
+      "doc_id": "2402.09739",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q129",
+      "doc_id": "2405.02774",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q129",
+      "doc_id": "2510.06048",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q129",
+      "doc_id": "2310.15389",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q129",
+      "doc_id": "2306.10165",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q130",
+      "doc_id": "2409.19804",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q130",
+      "doc_id": "2502.11883",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q130",
+      "doc_id": "1809.03040",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q130",
+      "doc_id": "2409.11598",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q130",
+      "doc_id": "2105.05779",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "2403.05175",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "2201.12522",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "1810.01256",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "2210.02661",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "1910.04112",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "1905.02099",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "2504.14727",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q131",
+      "doc_id": "2010.05880",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q132",
+      "doc_id": "2105.13856",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q132",
+      "doc_id": "1910.11834",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q132",
+      "doc_id": "1805.01070",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q132",
+      "doc_id": "2301.03344",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q132",
+      "doc_id": "1704.04154",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q132",
+      "doc_id": "2304.11434",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q133",
+      "doc_id": "2112.09118",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q133",
+      "doc_id": "2201.07366",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q133",
+      "doc_id": "2308.06556",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q133",
+      "doc_id": "2110.08872",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q133",
+      "doc_id": "2209.13832",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q133",
+      "doc_id": "2503.04162",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q134",
+      "doc_id": "2510.09897",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q134",
+      "doc_id": "2502.13668",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q134",
+      "doc_id": "2306.07193",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q134",
+      "doc_id": "1101.1637",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q135",
+      "doc_id": "2203.01587",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q135",
+      "doc_id": "2405.17485",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q135",
+      "doc_id": "2409.14091",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q135",
+      "doc_id": "2112.02191",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q136",
+      "doc_id": "2408.03765",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q136",
+      "doc_id": "2210.03838",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q136",
+      "doc_id": "2301.07919",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q136",
+      "doc_id": "2210.05033",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q136",
+      "doc_id": "1804.07754",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q137",
+      "doc_id": "2310.05150",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q137",
+      "doc_id": "2001.02912",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q137",
+      "doc_id": "1912.06859",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q137",
+      "doc_id": "2104.04501",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q138",
+      "doc_id": "2310.16960",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q138",
+      "doc_id": "2402.07157",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q138",
+      "doc_id": "2410.11711",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q138",
+      "doc_id": "2312.08642",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q138",
+      "doc_id": "2510.03515",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q138",
+      "doc_id": "2506.01096",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q138",
+      "doc_id": "2503.07065",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q139",
+      "doc_id": "2111.04964",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q139",
+      "doc_id": "1904.05835",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q139",
+      "doc_id": "2210.13014",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q139",
+      "doc_id": "1805.04770",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q139",
+      "doc_id": "2311.00428",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q140",
+      "doc_id": "2511.02958",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q140",
+      "doc_id": "2407.03277",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q140",
+      "doc_id": "1810.02268",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q140",
+      "doc_id": "2308.07286",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q141",
+      "doc_id": "2307.03172",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q141",
+      "doc_id": "2412.07171",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q141",
+      "doc_id": "2502.15592",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q141",
+      "doc_id": "2501.12766",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q141",
+      "doc_id": "2508.15190",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q142",
+      "doc_id": "2201.06592",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q142",
+      "doc_id": "1104.3213",
+      "primary": 2,
+      "secondary": 1
+    },
+    {
+      "query_id": "q142",
+      "doc_id": "2108.06010",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q142",
+      "doc_id": "2511.19325",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q143",
+      "doc_id": "2401.16744",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q143",
+      "doc_id": "2203.09258",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q143",
+      "doc_id": "2112.15571",
+      "primary": 1,
+      "secondary": 1
+    },
+    {
+      "query_id": "q143",
+      "doc_id": "2110.14844",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q143",
+      "doc_id": "2012.15445",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q144",
+      "doc_id": "2511.08029",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q144",
+      "doc_id": "2504.21015",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q144",
+      "doc_id": "1707.05612",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q144",
+      "doc_id": "2411.02404",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q145",
+      "doc_id": "1811.00911",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q145",
+      "doc_id": "2412.19069",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q145",
+      "doc_id": "1608.04468",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q145",
+      "doc_id": "2412.19436",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q146",
+      "doc_id": "1906.04933",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q146",
+      "doc_id": "2210.13355",
+      "primary": 0,
+      "secondary": 0
+    },
+    {
+      "query_id": "q146",
+      "doc_id": "2406.18065",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q146",
+      "doc_id": "2006.08914",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q146",
+      "doc_id": "2009.04057",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q147",
+      "doc_id": "2506.20241",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q147",
+      "doc_id": "2404.00942",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q147",
+      "doc_id": "2306.09841",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q147",
+      "doc_id": "2505.13484",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q147",
+      "doc_id": "2412.10849",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q147",
+      "doc_id": "2408.03281",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q147",
+      "doc_id": "2404.15522",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q148",
+      "doc_id": "2412.14660",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q148",
+      "doc_id": "2503.15850",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q148",
+      "doc_id": "2503.12528",
+      "primary": 1,
+      "secondary": 2
+    },
+    {
+      "query_id": "q148",
+      "doc_id": "2510.24505",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q149",
+      "doc_id": "2505.20103",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q149",
+      "doc_id": "2108.07571",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q149",
+      "doc_id": "2002.06961",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q150",
+      "doc_id": "2209.00830",
+      "primary": 1,
+      "secondary": 0
+    },
+    {
+      "query_id": "q150",
+      "doc_id": "2105.08128",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q150",
+      "doc_id": "2112.02359",
+      "primary": 0,
+      "secondary": 2
+    },
+    {
+      "query_id": "q150",
+      "doc_id": "2001.04362",
+      "primary": 2,
+      "secondary": 2
+    },
+    {
+      "query_id": "q150",
+      "doc_id": "2502.21313",
+      "primary": 2,
+      "secondary": 0
+    },
+    {
+      "query_id": "q150",
+      "doc_id": "2308.02185",
+      "primary": 2,
+      "secondary": 2
+    }
+  ]
+}

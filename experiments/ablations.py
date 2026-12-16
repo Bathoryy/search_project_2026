@@ -1,19 +1,5 @@
-"""Compare BM25 and title3 on the same judged queries."""
-import json
-from pathlib import Path
-
-from src.statistics import paired_permutation_test
-
-
-def compare(report, candidate="title3"):
-    def scores(system):
-        return {qid: row["nDCG@10"] for qid, row in report[system]["per_query"].items()}
-
-    return paired_permutation_test(scores("bm25"), scores(candidate))
-
-
-if __name__ == "__main__":
-    path = Path("results/metrics.json")
-    if not path.exists():
-        raise SystemExit("Сначала запустите python reproduce.py с полной разметкой.")
-    print("title3 vs BM25 · nDCG@10", compare(json.loads(path.read_text(encoding="utf-8"))))
+def run(table):
+    pairs={'drop_reranker':('final','hybrid_ann'),'exact_instead_ann':('final','hybrid_ce'),'drop_dense':('hybrid_ce','bm25_ce'),'drop_bm25':('hybrid_ce','dense_ce'),'convex_instead_selected':('hybrid','hybrid_convex')}
+    if 'hybrid_rrf' in table:
+        pairs.pop('convex_instead_selected'); pairs['rrf_instead_convex']=('hybrid','hybrid_rrf')
+    return {name:{'reference':ref,'variant':alt,'delta_ndcg@10':table[alt]['ndcg@10']-table[ref]['ndcg@10']} for name,(ref,alt) in pairs.items()}
